@@ -1,0 +1,5679 @@
+{
+  "worlds": [
+    {
+      "id": "earth",
+      "region": "penumbra",
+      "name": [
+        "Земля",
+        "Earth"
+      ],
+      "opens": {
+        "shadowlands": null,
+        "spirit_wilds": null,
+        "astral_plane": null,
+        "chimare": null,
+        "digital_web": [
+          "с 1940",
+          "from 1940"
+        ],
+        "court_of_eshtarra": [
+          "фера",
+          "Fera"
+        ],
+        "shard_realm_of_prime": [
+          "доступ в Глубокую Умбру",
+          "Deep Umbra access"
+        ],
+        "near_dreaming": [
+          "кровь фей",
+          "fae blood"
+        ],
+        "hollow_worlds": [
+          "особая шахта",
+          "special mine"
+        ],
+        "demesne": [
+          "маг",
+          "mage"
+        ],
+        "calumn": null
+      },
+      "actions": [
+        "umbra_place_periphery",
+        "umbra_place_glen",
+        "umbra_place_blight",
+        "umbra_place_broken_lands",
+        "umbra_place_hellhole",
+        "umbra_place_broken_mirror",
+        "umbra_place_earth",
+        "umbra_manipulate_the_gauntlet",
+        "umbra_manipulate_the_shroud"
+      ],
+      "finds": [],
+      "tags": [],
+      "x": 0,
+      "y": 0,
+      "radius": 45
+    },
+    {
+      "id": "astral_plane",
+      "region": "astral_reaches",
+      "name": [
+        "Астрал",
+        "Astral Plane"
+      ],
+      "opens": {
+        "earth": null,
+        "spirit_wilds": null,
+        "vulgate": null,
+        "the_homeland_of_the_stargazers": null
+      },
+      "actions": [
+        "umbra_learning_train_start"
+      ],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": 0,
+      "y": -189,
+      "radius": 35
+    },
+    {
+      "id": "vulgate",
+      "region": "astral_reaches",
+      "name": [
+        "Общепринятости",
+        "Vulgate"
+      ],
+      "opens": {
+        "astral_plane": null,
+        "spires": null,
+        "grand_hall": null
+      },
+      "actions": [
+        "umbra_diplomacy_train_start"
+      ],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": 30,
+      "y": -305,
+      "radius": 13
+    },
+    {
+      "id": "grand_hall",
+      "region": "astral_reaches",
+      "name": [
+        "Великая галерея",
+        "Grand Hall"
+      ],
+      "opens": {
+        "vulgate": null
+      },
+      "actions": [],
+      "finds": [
+        "grand_hall_expedition"
+      ],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": 46,
+      "y": -360,
+      "radius": 11
+    },
+    {
+      "id": "spires",
+      "region": "astral_reaches",
+      "name": [
+        "Шпили",
+        "Spires"
+      ],
+      "opens": {
+        "vulgate": null,
+        "epiphamy": null,
+        "elemental_courts": null,
+        "the_court_of_the_muses": null,
+        "inventium": null
+      },
+      "actions": [
+        "umbra_intrigue_train_start"
+      ],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -27,
+      "y": -286,
+      "radius": 16
+    },
+    {
+      "id": "inventium",
+      "region": "astral_reaches",
+      "name": [
+        "Изобретариум",
+        "Inventium"
+      ],
+      "opens": {
+        "spires": null
+      },
+      "actions": [
+        "umbra_search_invention_start",
+        "umbra_search_innovation_start"
+      ],
+      "finds": [
+        "search_invention_unlock",
+        "search_innovation_unlock",
+        "search_invention_up",
+        "search_invention_gold",
+        "search_innovation_up"
+      ],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -64,
+      "y": -335,
+      "radius": 11
+    },
+    {
+      "id": "epiphamy",
+      "region": "astral_reaches",
+      "name": [
+        "Образности",
+        "Epiphamy"
+      ],
+      "opens": {
+        "shadowlands": null,
+        "spires": null,
+        "heaven": null,
+        "city_of_brass": null
+      },
+      "actions": [
+        "umbra_stewardship_train_start"
+      ],
+      "finds": [
+        "epiphamies_expedition"
+      ],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -77,
+      "y": -227,
+      "radius": 14
+    },
+    {
+      "id": "city_of_brass",
+      "region": "astral_reaches",
+      "name": [
+        "Латунный город",
+        "City of Brass"
+      ],
+      "opens": {
+        "epiphamy": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -89,
+      "y": -285,
+      "radius": 11
+    },
+    {
+      "id": "elemental_courts",
+      "region": "astral_reaches",
+      "name": [
+        "Дворы стихий",
+        "Elemental Courts"
+      ],
+      "opens": {
+        "spires": null
+      },
+      "actions": [],
+      "finds": [
+        "elemental_court_armor_expedition",
+        "elemental_court_armor_expedition2",
+        "elemental_court_armor_expedition3",
+        "elemental_court_armor_expedition4"
+      ],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": 56,
+      "y": -260,
+      "radius": 11
+    },
+    {
+      "id": "the_court_of_the_muses",
+      "region": "astral_reaches",
+      "name": [
+        "Двор муз",
+        "The Court of the Muses"
+      ],
+      "opens": {
+        "spires": null
+      },
+      "actions": [],
+      "finds": [
+        "muse_expedition"
+      ],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -10,
+      "y": -346,
+      "radius": 11
+    },
+    {
+      "id": "spirit_wilds",
+      "region": "spirit_wilds",
+      "name": [
+        "Духовные дебри",
+        "Spirit Wilds"
+      ],
+      "opens": {
+        "earth": null,
+        "astral_plane": null,
+        "shadowlands": null,
+        "aetherial_realm": null,
+        "atrocity_realm": null,
+        "battleground": null,
+        "erebus": null,
+        "flux_realm": null,
+        "hy_brasil": null,
+        "legendary_realm": null,
+        "pangaea": null,
+        "summer_country": null,
+        "wolfhome": [
+          "оборотень-волк",
+          "werewolf"
+        ],
+        "xi_wang_chin": null,
+        "heavenly_flower_garden": null,
+        "umi": null,
+        "cyberrealm": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ],
+        "mountains_of_heaven": [
+          "Срединное царство",
+          "Middle Kingdom"
+        ],
+        "tiger_lands": [
+          "Срединное царство",
+          "Middle Kingdom"
+        ],
+        "scar": [
+          "с эпохи «Тёмная фантастика»",
+          "Dark Fantastic era or later"
+        ],
+        "the_homeland_of_the_black_furies": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_bone_gnawers": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_children_of_gaia": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_fianna": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_get_of_fenris": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_glass_walkers": [
+          "Стражи людей",
+          "Warders of Men"
+        ],
+        "the_homeland_of_the_red_talons": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_shadow_lords": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_stargazers": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_silver_fangs": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_uktena": [
+          "Сиберах",
+          "Siberakh"
+        ],
+        "the_homeland_of_the_wendigo": [
+          "Сиберах",
+          "Siberakh"
+        ],
+        "the_homeland_of_the_croatan": [
+          "Сиберах",
+          "Siberakh"
+        ],
+        "the_former_homeland_of_the_white_howlers": [
+          "Танцоры Чёрной Спирали",
+          "Black Spiral Dancers"
+        ],
+        "the_homeland_of_the_silent_striders": [
+          "своё племя",
+          "matching tribe"
+        ],
+        "the_homeland_of_the_corax": [
+          "коракс",
+          "Corax"
+        ],
+        "the_homeland_of_the_nuwisha": [
+          "нувиша",
+          "Nuwisha"
+        ],
+        "the_homeland_of_the_bunyip": [
+          "моколе",
+          "Mokolé"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -354,
+      "y": 213,
+      "radius": 39
+    },
+    {
+      "id": "calumn",
+      "region": "spirit_wilds",
+      "name": [
+        "Клевета",
+        "Calumn"
+      ],
+      "opens": {
+        "astral_plane": null,
+        "spirit_wilds": null,
+        "shadowlands": null,
+        "central_duchy": null,
+        "atrocity_realm": null,
+        "scar": [
+          "с эпохи «Тёмная фантастика»",
+          "Dark Fantastic era or later"
+        ]
+      },
+      "actions": [
+        "umbra_bow_to_wyrm"
+      ],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_eventful_umbra_location",
+        "in_wyrm_trap_umbra_location"
+      ],
+      "x": -161,
+      "y": 189,
+      "radius": 17
+    },
+    {
+      "id": "heavenly_flower_garden",
+      "region": "spirit_wilds",
+      "name": [
+        "Небесный цветочный сад",
+        "Heavenly Flower Garden"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -491,
+      "y": 264,
+      "radius": 11
+    },
+    {
+      "id": "xi_wang_chin",
+      "region": "spirit_wilds",
+      "name": [
+        "Си Ван Ци",
+        "Xi Wang Chi"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -377,
+      "y": 318,
+      "radius": 11
+    },
+    {
+      "id": "atrocity_realm",
+      "region": "spirit_wilds",
+      "name": [
+        "Сфера жестокости",
+        "Atrocity Realm"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "calumn": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_eventful_umbra_location"
+      ],
+      "x": -228,
+      "y": 253,
+      "radius": 12
+    },
+    {
+      "id": "battleground",
+      "region": "spirit_wilds",
+      "name": [
+        "Поле битвы",
+        "Battleground"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [
+        "umbra_martial_train_start",
+        "umbra_gain_commander_trait"
+      ],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -336,
+      "y": 355,
+      "radius": 11
+    },
+    {
+      "id": "cyberrealm",
+      "region": "spirit_wilds",
+      "name": [
+        "Киберсфера",
+        "CyberRealm"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "digital_web": [
+          "с 1940",
+          "from 1940"
+        ],
+        "the_homeland_of_the_bone_gnawers": null,
+        "the_homeland_of_the_glass_walkers": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -432,
+      "y": 199,
+      "radius": 14
+    },
+    {
+      "id": "erebus",
+      "region": "spirit_wilds",
+      "name": [
+        "Эребус",
+        "Erebus"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "the_former_homeland_of_the_white_howlers": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_eventful_umbra_location"
+      ],
+      "x": -372,
+      "y": 150,
+      "radius": 12
+    },
+    {
+      "id": "flux_realm",
+      "region": "spirit_wilds",
+      "name": [
+        "Мир потока",
+        "Flux Realm"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_eventful_umbra_location"
+      ],
+      "x": -314,
+      "y": 263,
+      "radius": 11
+    },
+    {
+      "id": "hy_brasil",
+      "region": "spirit_wilds",
+      "name": [
+        "Хай-Бразил",
+        "Hy-Brasil"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "the_homeland_of_the_fianna": null,
+        "the_former_homeland_of_the_white_howlers": null,
+        "arcadia": [
+          "эпоха фей < 3",
+          "fae era < 3"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -267,
+      "y": 156,
+      "radius": 14
+    },
+    {
+      "id": "legendary_realm",
+      "region": "spirit_wilds",
+      "name": [
+        "Легендарная сфера",
+        "Legendary Realm"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "the_homeland_of_the_wendigo": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -465,
+      "y": 121,
+      "radius": 12
+    },
+    {
+      "id": "mountains_of_heaven",
+      "region": "spirit_wilds",
+      "name": [
+        "Небесные горы",
+        "Mountains of Heaven"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -387,
+      "y": 367,
+      "radius": 11
+    },
+    {
+      "id": "pangaea",
+      "region": "spirit_wilds",
+      "name": [
+        "Пангея",
+        "Pangaea"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "the_homeland_of_the_wendigo": null,
+        "the_former_homeland_of_the_white_howlers": null
+      },
+      "actions": [],
+      "finds": [
+        "paleontologist"
+      ],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -431,
+      "y": 141,
+      "radius": 13
+    },
+    {
+      "id": "scar",
+      "region": "spirit_wilds",
+      "name": [
+        "Шрам",
+        "Scar"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "central_duchy": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": -306,
+      "y": 115,
+      "radius": 12
+    },
+    {
+      "id": "summer_country",
+      "region": "spirit_wilds",
+      "name": [
+        "Страна лета",
+        "Summer Country"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -338,
+      "y": 290,
+      "radius": 11
+    },
+    {
+      "id": "tiger_lands",
+      "region": "spirit_wilds",
+      "name": [
+        "Земли тигров",
+        "Tiger Lands"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -540,
+      "y": 261,
+      "radius": 11
+    },
+    {
+      "id": "umi",
+      "region": "spirit_wilds",
+      "name": [
+        "Уми",
+        "Umi"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -294,
+      "y": 316,
+      "radius": 11
+    },
+    {
+      "id": "wolfhome",
+      "region": "spirit_wilds",
+      "name": [
+        "Волчий дом",
+        "Wolfhome"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -518,
+      "y": 162,
+      "radius": 11
+    },
+    {
+      "id": "the_homeland_of_the_black_furies",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Чёрных фурий",
+        "The Homeland of the Black Furies"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -467,
+      "y": 310,
+      "radius": 11
+    },
+    {
+      "id": "the_homeland_of_the_bone_gnawers",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Грызущих кости",
+        "The Homeland of the Bone Gnawers"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "cyberrealm": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ],
+        "the_homeland_of_the_glass_walkers": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -448,
+      "y": 253,
+      "radius": 13
+    },
+    {
+      "id": "the_homeland_of_the_children_of_gaia",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Детей Геи",
+        "The Homeland of the Children of Gaia"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -509,
+      "y": 311,
+      "radius": 11
+    },
+    {
+      "id": "the_homeland_of_the_fianna",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Фианна",
+        "The Homeland of the Fianna"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "hy_brasil": [
+          "феи или родство с феями",
+          "fae or fae kin"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -277,
+      "y": 269,
+      "radius": 12
+    },
+    {
+      "id": "the_homeland_of_the_get_of_fenris",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Отпрысков Фенрира",
+        "The Homeland of the Get of Fenris"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -523,
+      "y": 213,
+      "radius": 11
+    },
+    {
+      "id": "the_homeland_of_the_glass_walkers",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Ходящих по стеклу",
+        "The Homeland of the Glass Walkers"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "cyberrealm": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ],
+        "the_homeland_of_the_bone_gnawers": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -469,
+      "y": 219,
+      "radius": 13
+    },
+    {
+      "id": "the_homeland_of_the_red_talons",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Красных когтей",
+        "The Homeland of the Red Talons"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -334,
+      "y": 152,
+      "radius": 11
+    },
+    {
+      "id": "the_homeland_of_the_shadow_lords",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Теневых владык",
+        "The Homeland of the Shadow Lords"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -470,
+      "y": 176,
+      "radius": 11
+    },
+    {
+      "id": "the_homeland_of_the_stargazers",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Звездочётов",
+        "The Homeland of the Stargazers"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "astral_plane": null,
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -245,
+      "y": 96,
+      "radius": 13
+    },
+    {
+      "id": "the_homeland_of_the_silver_fangs",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Серебряных клыков",
+        "The Homeland of the Silver Fangs"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -475,
+      "y": 349,
+      "radius": 11
+    },
+    {
+      "id": "the_homeland_of_the_uktena",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Уктена",
+        "The Homeland of the Uktena"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "the_homeland_of_the_wendigo": null,
+        "galunlati": null,
+        "abyss": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -266,
+      "y": 210,
+      "radius": 14
+    },
+    {
+      "id": "galunlati",
+      "region": "spirit_wilds",
+      "name": [
+        "Галунлати",
+        "Galunlati"
+      ],
+      "opens": {
+        "the_homeland_of_the_uktena": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -247,
+      "y": 301,
+      "radius": 11
+    },
+    {
+      "id": "the_homeland_of_the_wendigo",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Вендиго",
+        "The Homeland of the Wendigo"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "weaver_reaches": null,
+        "wyld_reaches": null,
+        "wyrm_reaches": null,
+        "pangaea": null,
+        "legendary_realm": null,
+        "the_homeland_of_the_uktena": null,
+        "the_homeland_of_the_croatan": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -350,
+      "y": 111,
+      "radius": 18
+    },
+    {
+      "id": "the_former_homeland_of_the_white_howlers",
+      "region": "spirit_wilds",
+      "name": [
+        "Бывшая родина Белых завывателей",
+        "The Former Homeland of the White Howlers"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "pangaea": null,
+        "hy_brasil": [
+          "феи или родство с феями",
+          "fae or fae kin"
+        ],
+        "aetherial_realm": null,
+        "black_spiral_labyrinth": null,
+        "erebus": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -409,
+      "y": 102,
+      "radius": 17
+    },
+    {
+      "id": "the_homeland_of_the_bunyip",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Буньип",
+        "The Homeland of the Bunyip"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "dreamtime": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -221,
+      "y": 197,
+      "radius": 12
+    },
+    {
+      "id": "the_homeland_of_the_croatan",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Кроатан",
+        "The Homeland of the Croatan"
+      ],
+      "opens": {
+        "the_homeland_of_the_wendigo": null,
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -296,
+      "y": 184,
+      "radius": 12
+    },
+    {
+      "id": "the_homeland_of_the_silent_striders",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Безмолвных странников",
+        "The Homeland of the Silent Striders"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -407,
+      "y": 297,
+      "radius": 11
+    },
+    {
+      "id": "the_homeland_of_the_corax",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Кораксов",
+        "The Homeland of the Corax"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "astral_plane": null,
+        "shadowlands": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -224,
+      "y": 151,
+      "radius": 13
+    },
+    {
+      "id": "the_homeland_of_the_nuwisha",
+      "region": "spirit_wilds",
+      "name": [
+        "Родина Нувиша",
+        "The Homeland of the Nuwisha"
+      ],
+      "opens": {
+        "spirit_wilds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -424,
+      "y": 339,
+      "radius": 11
+    },
+    {
+      "id": "shadowlands",
+      "region": "underworld",
+      "name": [
+        "Загробные миры",
+        "Shadowlands"
+      ],
+      "opens": {
+        "earth": null,
+        "spirit_wilds": null,
+        "epiphamy": null,
+        "sea_of_shadow": [
+          "до 1605",
+          "before 1605"
+        ],
+        "tempest": [
+          "1605–1998",
+          "1605–1998"
+        ],
+        "stormwall": [
+          "с 1999",
+          "from 1999"
+        ],
+        "river_of_death": null,
+        "dark_kingdom_of_sand": [
+          "мумия",
+          "mummy"
+        ],
+        "dark_kingdom_of_iron": [
+          "столица — Европа или Малая Азия",
+          "capital — Europe or Asia Minor"
+        ],
+        "dark_kingdom_of_ivory": [
+          "столица — Африка",
+          "capital — Africa"
+        ],
+        "dark_kingdom_of_jade": [
+          "столица — Тибет или Степь",
+          "capital — Tibet or the Steppe"
+        ],
+        "swar": [
+          "столица — Индия",
+          "capital — India"
+        ],
+        "night_markets": [
+          "столица — Бирма",
+          "capital — Burma"
+        ],
+        "mantaqat_khayal": [
+          "столица — Ближний Восток или Персия",
+          "capital — Middle East or Persia"
+        ],
+        "dark_kingdom_of_clay": [
+          "столица — прочие регионы",
+          "capital — other regions"
+        ],
+        "dark_kingdom_of_obsidian": [
+          "столица — прочие регионы",
+          "capital — other regions"
+        ]
+      },
+      "actions": [
+        "umbra_place_shadowlands",
+        "umbra_place_dark_kingdom",
+        "umbra_recruit_wraith"
+      ],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": 337,
+      "y": 157,
+      "radius": 37
+    },
+    {
+      "id": "tempest",
+      "region": "underworld",
+      "name": [
+        "Буря",
+        "Tempest"
+      ],
+      "opens": {
+        "shadowlands": null,
+        "sunless_sea": null,
+        "dis": null,
+        "islands_of_flint": null,
+        "mirrorlands": null,
+        "neter_khertet": null,
+        "pod_realm_labyrinth": null,
+        "abyss": null
+      },
+      "actions": [
+        "umbra_collect_artifact_pieces_start"
+      ],
+      "finds": [
+        "whistimmu_ailerons",
+        "whistimmu_cerements",
+        "whistimmu_kraken",
+        "whistimmu_mourners",
+        "whistimmu_shroudrippers",
+        "whistimmu_tindelhounds",
+        "flying_dutchman",
+        "plasmics"
+      ],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_tempest_trap_umbra_location"
+      ],
+      "x": 345,
+      "y": 226,
+      "radius": 18
+    },
+    {
+      "id": "sea_of_shadow",
+      "region": "underworld",
+      "name": [
+        "Море теней",
+        "Sea of Shadows"
+      ],
+      "opens": {
+        "shadowlands": null,
+        "sunless_sea": null,
+        "dis": null,
+        "islands_of_flint": null,
+        "mirrorlands": null,
+        "neter_khertet": null,
+        "pod_realm_labyrinth": null,
+        "abyss": null
+      },
+      "actions": [
+        "umbra_collect_artifact_pieces_start"
+      ],
+      "finds": [
+        "whistimmu_ailerons",
+        "whistimmu_cerements",
+        "whistimmu_kraken",
+        "whistimmu_mourners",
+        "whistimmu_shroudrippers",
+        "whistimmu_tindelhounds",
+        "plasmics"
+      ],
+      "tags": [],
+      "x": 302,
+      "y": 252,
+      "radius": 18
+    },
+    {
+      "id": "stormwall",
+      "region": "underworld",
+      "name": [
+        "Штормовая стена",
+        "Stormwall"
+      ],
+      "opens": {
+        "shadowlands": null,
+        "sunless_sea": null,
+        "dis": null,
+        "islands_of_flint": null,
+        "mirrorlands": null,
+        "neter_khertet": null,
+        "pod_realm_labyrinth": null,
+        "abyss": null
+      },
+      "actions": [
+        "umbra_collect_artifact_pieces_start"
+      ],
+      "finds": [
+        "whistimmu_ailerons",
+        "whistimmu_cerements",
+        "whistimmu_kraken",
+        "whistimmu_mourners",
+        "whistimmu_shroudrippers",
+        "whistimmu_tindelhounds",
+        "flying_dutchman",
+        "plasmics"
+      ],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_tempest_trap_umbra_location"
+      ],
+      "x": 283,
+      "y": 313,
+      "radius": 32
+    },
+    {
+      "id": "mirrorlands",
+      "region": "underworld",
+      "name": [
+        "Зеркальные земли",
+        "Mirrorlands"
+      ],
+      "opens": {
+        "sea_of_shadow": [
+          "до 1605",
+          "before 1605"
+        ],
+        "tempest": [
+          "1605–1998",
+          "1605–1998"
+        ],
+        "stormwall": [
+          "с 1999",
+          "from 1999"
+        ],
+        "island_below_the_sea": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 287,
+      "y": 209,
+      "radius": 14
+    },
+    {
+      "id": "island_below_the_sea",
+      "region": "underworld",
+      "name": [
+        "Остров под морем",
+        "Island Below the Sea"
+      ],
+      "opens": {
+        "mirrorlands": null,
+        "abyss": null,
+        "oblivion": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 237,
+      "y": 139,
+      "radius": 13
+    },
+    {
+      "id": "dis",
+      "region": "underworld",
+      "name": [
+        "Дис",
+        "Dis"
+      ],
+      "opens": {
+        "sea_of_shadow": [
+          "до 1605",
+          "before 1605"
+        ],
+        "tempest": [
+          "1605–1998",
+          "1605–1998"
+        ],
+        "stormwall": [
+          "с 1999",
+          "from 1999"
+        ],
+        "pod_realm_labyrinth": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 227,
+      "y": 293,
+      "radius": 14
+    },
+    {
+      "id": "swar",
+      "region": "underworld",
+      "name": [
+        "Свар",
+        "Swar"
+      ],
+      "opens": {
+        "river_of_death": null,
+        "shadowlands": null
+      },
+      "actions": [
+        "umbra_hire_artificer"
+      ],
+      "finds": [
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom"
+      ],
+      "x": 497,
+      "y": 157,
+      "radius": 12
+    },
+    {
+      "id": "night_markets",
+      "region": "underworld",
+      "name": [
+        "Ночные рынки",
+        "Night Markets"
+      ],
+      "opens": {
+        "river_of_death": null,
+        "shadowlands": null
+      },
+      "actions": [
+        "umbra_hire_artificer"
+      ],
+      "finds": [
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom"
+      ],
+      "x": 432,
+      "y": 244,
+      "radius": 12
+    },
+    {
+      "id": "mantaqat_khayal",
+      "region": "underworld",
+      "name": [
+        "Мантакат Хайял",
+        "Mantaqat Khayal"
+      ],
+      "opens": {
+        "river_of_death": null,
+        "shadowlands": null
+      },
+      "actions": [
+        "umbra_hire_artificer"
+      ],
+      "finds": [
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom"
+      ],
+      "x": 477,
+      "y": 340,
+      "radius": 12
+    },
+    {
+      "id": "islands_of_flint",
+      "region": "underworld",
+      "name": [
+        "Острова кремня",
+        "Islands of Flint"
+      ],
+      "opens": {
+        "sea_of_shadow": [
+          "до 1605",
+          "before 1605"
+        ],
+        "tempest": [
+          "1605–1998",
+          "1605–1998"
+        ],
+        "stormwall": [
+          "с 1999",
+          "from 1999"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 365,
+      "y": 307,
+      "radius": 13
+    },
+    {
+      "id": "river_of_death",
+      "region": "underworld",
+      "name": [
+        "Река смерти",
+        "River of Death"
+      ],
+      "opens": {
+        "shadowlands": null,
+        "isle_of_sorrows": null,
+        "dark_kingdom_of_iron": null,
+        "dark_kingdom_of_clay": null,
+        "dark_kingdom_of_ivory": null,
+        "dark_kingdom_of_jade": null,
+        "dark_kingdom_of_obsidian": null,
+        "dark_kingdom_of_sand": null,
+        "swar": null,
+        "night_markets": null,
+        "mantaqat_khayal": null,
+        "isle_of_eurydice": null
+      },
+      "actions": [],
+      "finds": [
+        "flying_dutchman"
+      ],
+      "tags": [],
+      "x": 492,
+      "y": 264,
+      "radius": 35
+    },
+    {
+      "id": "sunless_sea",
+      "region": "underworld",
+      "name": [
+        "Сумрачное море",
+        "Sunless Sea"
+      ],
+      "opens": {
+        "sea_of_shadow": [
+          "до 1605",
+          "before 1605"
+        ],
+        "tempest": [
+          "1605–1998",
+          "1605–1998"
+        ],
+        "stormwall": [
+          "с 1999",
+          "from 1999"
+        ],
+        "far_shore": null,
+        "weeping_bay": null
+      },
+      "actions": [],
+      "finds": [
+        "flying_dutchman"
+      ],
+      "tags": [],
+      "x": 406,
+      "y": 282,
+      "radius": 16
+    },
+    {
+      "id": "far_shore",
+      "region": "underworld",
+      "name": [
+        "Далёкие берега",
+        "Far Shore"
+      ],
+      "opens": {
+        "sunless_sea": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 434,
+      "y": 373,
+      "radius": 11
+    },
+    {
+      "id": "weeping_bay",
+      "region": "underworld",
+      "name": [
+        "Плачущий залив",
+        "Weeping Bay"
+      ],
+      "opens": {
+        "sunless_sea": null,
+        "sea_of_souls": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 457,
+      "y": 214,
+      "radius": 12
+    },
+    {
+      "id": "sea_of_souls",
+      "region": "underworld",
+      "name": [
+        "Море душ",
+        "Sea of Souls"
+      ],
+      "opens": {
+        "weeping_bay": null,
+        "isle_of_sorrows": null
+      },
+      "actions": [],
+      "finds": [
+        "flying_dutchman"
+      ],
+      "tags": [],
+      "x": 548,
+      "y": 163,
+      "radius": 12
+    },
+    {
+      "id": "isle_of_sorrows",
+      "region": "underworld",
+      "name": [
+        "Остров скорби",
+        "Isle of Sorrows"
+      ],
+      "opens": {
+        "sea_of_souls": null,
+        "river_of_death": null,
+        "dark_kingdom_of_iron": null,
+        "dark_kingdom_of_wire": [
+          "с 1946",
+          "from 1946"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 582,
+      "y": 223,
+      "radius": 14
+    },
+    {
+      "id": "dark_kingdom_of_iron",
+      "region": "underworld",
+      "name": [
+        "Тёмное королевство Железа",
+        "Dark Kingdom of Iron"
+      ],
+      "opens": {
+        "river_of_death": null,
+        "isle_of_sorrows": null
+      },
+      "actions": [
+        "umbra_commune_charon",
+        "umbra_hire_artificer",
+        "umbra_place_onyx_tower",
+        "umbra_place_veinous_stair",
+        "umbra_place_seat"
+      ],
+      "finds": [
+        "siklos",
+        "onyx_tower_unlock",
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom",
+        "has_umbra_ruler"
+      ],
+      "x": 492,
+      "y": 199,
+      "radius": 12
+    },
+    {
+      "id": "isle_of_eurydice",
+      "region": "underworld",
+      "name": [
+        "Остров Эвридики",
+        "Isle of Eurydice"
+      ],
+      "opens": {
+        "river_of_death": null
+      },
+      "actions": [
+        "umbra_place_seat_of_fate"
+      ],
+      "finds": [],
+      "tags": [],
+      "x": 586,
+      "y": 332,
+      "radius": 11
+    },
+    {
+      "id": "neter_khertet",
+      "region": "underworld",
+      "name": [
+        "Нетер-кхертет",
+        "Neter-khertet"
+      ],
+      "opens": {
+        "dark_kingdom_of_iron": null,
+        "dark_kingdom_of_sand": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": 397,
+      "y": 228,
+      "radius": 12
+    },
+    {
+      "id": "first_city",
+      "region": "underworld",
+      "name": [
+        "Первый город",
+        "First City"
+      ],
+      "opens": {
+        "earth": null,
+        "shadowlands": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": 53,
+      "y": 360,
+      "radius": 12,
+      "special": true
+    },
+    {
+      "id": "dark_kingdom_of_wire",
+      "region": "underworld",
+      "name": [
+        "Тёмное королевство Колючей проволоки",
+        "Dark Kingdom of Wire"
+      ],
+      "opens": {
+        "isle_of_sorrows": null
+      },
+      "actions": [
+        "umbra_hire_artificer"
+      ],
+      "finds": [
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom"
+      ],
+      "x": 606,
+      "y": 272,
+      "radius": 11
+    },
+    {
+      "id": "dark_kingdom_of_clay",
+      "region": "underworld",
+      "name": [
+        "Тёмное королевство Глины",
+        "Dark Kingdom of Clay"
+      ],
+      "opens": {
+        "river_of_death": null
+      },
+      "actions": [
+        "umbra_hire_artificer"
+      ],
+      "finds": [
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom"
+      ],
+      "x": 535,
+      "y": 359,
+      "radius": 11
+    },
+    {
+      "id": "dark_kingdom_of_ivory",
+      "region": "underworld",
+      "name": [
+        "Тёмное королевство Слоновой кости",
+        "Dark Kingdom of Ivory"
+      ],
+      "opens": {
+        "river_of_death": null,
+        "shadowlands": null
+      },
+      "actions": [
+        "umbra_hire_artificer"
+      ],
+      "finds": [
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom"
+      ],
+      "x": 527,
+      "y": 214,
+      "radius": 12
+    },
+    {
+      "id": "dark_kingdom_of_obsidian",
+      "region": "underworld",
+      "name": [
+        "Тёмное королевство Обсидиана",
+        "Dark Kingdom of Obsidian"
+      ],
+      "opens": {
+        "river_of_death": null
+      },
+      "actions": [
+        "umbra_hire_artificer"
+      ],
+      "finds": [
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom"
+      ],
+      "x": 455,
+      "y": 311,
+      "radius": 11
+    },
+    {
+      "id": "dark_kingdom_of_jade",
+      "region": "underworld",
+      "name": [
+        "Тёмное королевство Нефрита",
+        "Dark Kingdom of Jade"
+      ],
+      "opens": {
+        "river_of_death": null,
+        "feng_tu": null,
+        "shadowlands": null
+      },
+      "actions": [
+        "umbra_commune_yuhuang",
+        "umbra_hire_artificer",
+        "umbra_place_jade_palace"
+      ],
+      "finds": [
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom",
+        "has_umbra_ruler"
+      ],
+      "x": 419,
+      "y": 323,
+      "radius": 13
+    },
+    {
+      "id": "feng_tu",
+      "region": "underworld",
+      "name": [
+        "Фэн-ту",
+        "Feng-tu"
+      ],
+      "opens": {
+        "dark_kingdom_of_jade": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 376,
+      "y": 361,
+      "radius": 11
+    },
+    {
+      "id": "dark_kingdom_of_sand",
+      "region": "underworld",
+      "name": [
+        "Тёмное королевство Песка",
+        "Dark Kingdom of Sand"
+      ],
+      "opens": {
+        "river_of_death": null,
+        "fields_of_aaru": null,
+        "neter_khertet": null
+      },
+      "actions": [
+        "umbra_hire_artificer"
+      ],
+      "finds": [
+        "hire_artificer_unlock",
+        "hire_masquer_unlock"
+      ],
+      "tags": [
+        "in_dark_kingdom",
+        "in_eventful_umbra_location"
+      ],
+      "x": 431,
+      "y": 185,
+      "radius": 13
+    },
+    {
+      "id": "fields_of_aaru",
+      "region": "underworld",
+      "name": [
+        "Поля А'ару",
+        "Fields of A'aru"
+      ],
+      "opens": {
+        "dark_kingdom_of_sand": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 440,
+      "y": 131,
+      "radius": 11
+    },
+    {
+      "id": "pod_realm_labyrinth",
+      "region": "underworld",
+      "name": [
+        "Лабиринт",
+        "Labyrinth"
+      ],
+      "opens": {
+        "sea_of_shadow": [
+          "до 1605",
+          "before 1605"
+        ],
+        "tempest": [
+          "1605–1998",
+          "1605–1998"
+        ],
+        "stormwall": [
+          "с 1999",
+          "from 1999"
+        ],
+        "well_of_the_void": null,
+        "dis": null
+      },
+      "actions": [
+        "umbra_bow_to_wyrm"
+      ],
+      "finds": [
+        "doomslayer"
+      ],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_oblivion_trap_umbra_location"
+      ],
+      "x": 255,
+      "y": 246,
+      "radius": 16
+    },
+    {
+      "id": "well_of_the_void",
+      "region": "underworld",
+      "name": [
+        "Колодец пустоты",
+        "Well of the Void"
+      ],
+      "opens": {
+        "pod_realm_labyrinth": null,
+        "oblivion": null
+      },
+      "actions": [
+        "umbra_bow_to_wyrm"
+      ],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_oblivion_trap_umbra_location"
+      ],
+      "x": 274,
+      "y": 151,
+      "radius": 12
+    },
+    {
+      "id": "oblivion",
+      "region": "underworld",
+      "name": [
+        "Забвение",
+        "Oblivion"
+      ],
+      "opens": {},
+      "actions": [
+        "umbra_place_oblivion"
+      ],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": 310,
+      "y": 102,
+      "radius": 10
+    },
+    {
+      "id": "abyss",
+      "region": "underworld",
+      "name": [
+        "Бездна",
+        "Abyss"
+      ],
+      "opens": {
+        "sea_of_shadow": [
+          "до 1605",
+          "before 1605"
+        ],
+        "tempest": [
+          "1605–1998",
+          "1605–1998"
+        ],
+        "stormwall": [
+          "с 1999",
+          "from 1999"
+        ],
+        "island_below_the_sea": null,
+        "the_homeland_of_the_uktena": null,
+        "central_duchy": null
+      },
+      "actions": [
+        "umbra_bow_to_demon"
+      ],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_eventful_umbra_location"
+      ],
+      "x": 229,
+      "y": 206,
+      "radius": 17
+    },
+    {
+      "id": "aetherial_realm",
+      "region": "spirit_wilds",
+      "name": [
+        "Неземная сфера",
+        "Aetherial Realm"
+      ],
+      "opens": {
+        "spirit_wilds": null,
+        "the_former_homeland_of_the_white_howlers": null,
+        "court_of_eshtarra": null,
+        "court_of_sokhta": null,
+        "court_of_katanka_sonnak": null,
+        "court_of_mitanu": null,
+        "court_of_hakahe": null,
+        "court_of_tambiyah": null,
+        "court_of_nerigal": null,
+        "court_of_rorg": null,
+        "court_of_zarok": null,
+        "court_of_lu_bat": null,
+        "court_of_ruatma": null,
+        "court_of_shantar": null,
+        "court_of_meros": null,
+        "first_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -320,
+      "y": 24,
+      "radius": 33
+    },
+    {
+      "id": "first_horizon",
+      "region": "deep_umbra",
+      "name": [
+        "Первый горизонт",
+        "First Horizon"
+      ],
+      "opens": {
+        "true_horizon": null,
+        "shade_realm_of_correspondence": null,
+        "shade_realm_of_life": null,
+        "shade_realm_of_forces": null,
+        "shade_realm_of_matter": null,
+        "shade_realm_of_time": null,
+        "shade_realm_of_spirit": null,
+        "shade_realm_of_mind": null,
+        "shade_realm_of_entropy": null,
+        "shard_realm_of_prime": null,
+        "aetherial_realm": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -380,
+      "y": -222,
+      "radius": 18
+    },
+    {
+      "id": "shard_realm_of_prime",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Основы",
+        "Shard Realm of Prime"
+      ],
+      "opens": {
+        "court_of_eshtarra": null,
+        "earth": null,
+        "moon": null,
+        "first_horizon": null,
+        "court_of_sokhta": null,
+        "arcadia": [
+          "эпоха фей < 3",
+          "fae era < 3"
+        ]
+      },
+      "actions": [
+        "umbra_gaia_possesion"
+      ],
+      "finds": [
+        "gaia_possesion_chance"
+      ],
+      "tags": [],
+      "x": -261,
+      "y": -126,
+      "radius": 17
+    },
+    {
+      "id": "moon",
+      "region": "deep_umbra",
+      "name": [
+        "Луна",
+        "Moon"
+      ],
+      "opens": {
+        "shard_realm_of_prime": null,
+        "court_of_sokhta": null,
+        "darkside_moon_base": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ],
+        "victoria_station": [
+          "с 1893",
+          "from 1893"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -311,
+      "y": -106,
+      "radius": 14
+    },
+    {
+      "id": "darkside_moon_base",
+      "region": "deep_umbra",
+      "name": [
+        "Лунная база «Дарксайд»",
+        "Darkside Moon Base"
+      ],
+      "opens": {
+        "moon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -296,
+      "y": -159,
+      "radius": 11
+    },
+    {
+      "id": "victoria_station",
+      "region": "deep_umbra",
+      "name": [
+        "Станция «Виктория»",
+        "Victoria Station"
+      ],
+      "opens": {
+        "moon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -360,
+      "y": -102,
+      "radius": 11
+    },
+    {
+      "id": "court_of_eshtarra",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Эштарры",
+        "Court of Eshtarra"
+      ],
+      "opens": {
+        "earth": null,
+        "shard_realm_of_prime": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_eshtarra",
+        "umbra_eternal_grace_of_eshtarras"
+      ],
+      "finds": [
+        "eshtarra_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -190,
+      "y": -19,
+      "radius": 13
+    },
+    {
+      "id": "court_of_sokhta",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Сохты",
+        "Court of Sokhta"
+      ],
+      "opens": {
+        "moon": null,
+        "shard_realm_of_prime": null,
+        "aetherial_realm": null,
+        "weaver_reaches": null,
+        "wyld_reaches": null,
+        "wyrm_reaches": null
+      },
+      "actions": [
+        "umbra_commune_sokhta",
+        "umbra_shining_klaive_of_sokhta"
+      ],
+      "finds": [
+        "sokhta_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -392,
+      "y": -20,
+      "radius": 17
+    },
+    {
+      "id": "true_horizon",
+      "region": "deep_umbra",
+      "name": [
+        "Истинный горизонт",
+        "True Horizon"
+      ],
+      "opens": {
+        "first_horizon": null,
+        "far_horizon": null,
+        "shard_realm_of_infinity": null,
+        "shard_realm_of_correspondence": null,
+        "shard_realm_of_life": null,
+        "shard_realm_of_forces": null,
+        "autochthonia": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ],
+        "gernsback_continuum": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ],
+        "moreauvia": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ],
+        "horizon": null,
+        "balador": null,
+        "midrealm": null,
+        "red_donjon": [
+          "с 1400",
+          "from 1400"
+        ],
+        "yenosia": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -281,
+      "y": -247,
+      "radius": 32
+    },
+    {
+      "id": "autochthonia",
+      "region": "deep_umbra",
+      "name": [
+        "Автохтония",
+        "Autochthonia"
+      ],
+      "opens": {
+        "true_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -199,
+      "y": -281,
+      "radius": 11
+    },
+    {
+      "id": "balador",
+      "region": "deep_umbra",
+      "name": [
+        "Баладор",
+        "Balador"
+      ],
+      "opens": {
+        "true_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -296,
+      "y": -377,
+      "radius": 11
+    },
+    {
+      "id": "gernsback_continuum",
+      "region": "deep_umbra",
+      "name": [
+        "Континуум Гернсбека",
+        "Gernsback Continuum"
+      ],
+      "opens": {
+        "true_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -247,
+      "y": -298,
+      "radius": 11
+    },
+    {
+      "id": "midrealm",
+      "region": "deep_umbra",
+      "name": [
+        "Срединный мир",
+        "Midrealm"
+      ],
+      "opens": {
+        "true_horizon": null,
+        "null_zone": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -204,
+      "y": -140,
+      "radius": 12
+    },
+    {
+      "id": "moreauvia",
+      "region": "deep_umbra",
+      "name": [
+        "Моровия",
+        "Moreauvia"
+      ],
+      "opens": {
+        "true_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -389,
+      "y": -342,
+      "radius": 11
+    },
+    {
+      "id": "red_donjon",
+      "region": "deep_umbra",
+      "name": [
+        "Красный донжон",
+        "Red Donjon"
+      ],
+      "opens": {
+        "true_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -295,
+      "y": -328,
+      "radius": 11
+    },
+    {
+      "id": "yenosia",
+      "region": "deep_umbra",
+      "name": [
+        "Йеносия",
+        "Yenosia"
+      ],
+      "opens": {
+        "true_horizon": null,
+        "null_b": [
+          "с 1700",
+          "from 1700"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -254,
+      "y": -355,
+      "radius": 12
+    },
+    {
+      "id": "null_b",
+      "region": "deep_umbra",
+      "name": [
+        "Ноль-Бета",
+        "Null-B"
+      ],
+      "opens": {
+        "yenosia": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -201,
+      "y": -331,
+      "radius": 11
+    },
+    {
+      "id": "horizon",
+      "region": "deep_umbra",
+      "name": [
+        "Горизонт",
+        "Horizon"
+      ],
+      "opens": {
+        "true_horizon": null,
+        "concordia": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -355,
+      "y": -393,
+      "radius": 12
+    },
+    {
+      "id": "concordia",
+      "region": "deep_umbra",
+      "name": [
+        "Конкордия",
+        "Concordia"
+      ],
+      "opens": {
+        "horizon": [
+          "с 1450",
+          "from 1450"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -393,
+      "y": -424,
+      "radius": 11
+    },
+    {
+      "id": "shard_realm_of_infinity",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Бесконечности",
+        "Shard Realm of Infinity"
+      ],
+      "opens": {
+        "true_horizon": null,
+        "sun": null,
+        "court_of_katanka_sonnak": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -369,
+      "y": -266,
+      "radius": 13
+    },
+    {
+      "id": "sun",
+      "region": "deep_umbra",
+      "name": [
+        "Солнце",
+        "Sun"
+      ],
+      "opens": {
+        "court_of_katanka_sonnak": null,
+        "shard_realm_of_infinity": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": -327,
+      "y": -194,
+      "radius": 12
+    },
+    {
+      "id": "court_of_katanka_sonnak",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Катанка-Соннак",
+        "Court of Katanka-Sonnak"
+      ],
+      "opens": {
+        "sun": null,
+        "shard_realm_of_infinity": null,
+        "aetherial_realm": null,
+        "weaver_reaches": null,
+        "wyld_reaches": null,
+        "wyrm_reaches": null
+      },
+      "actions": [
+        "umbra_commune_katanka_sonnak",
+        "umbra_radiant_blade_of_katanka_sonnak"
+      ],
+      "finds": [
+        "katanka_sonnak_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -416,
+      "y": -62,
+      "radius": 17
+    },
+    {
+      "id": "shard_realm_of_correspondence",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Связей",
+        "Shard Realm of Correspondence"
+      ],
+      "opens": {
+        "true_horizon": null,
+        "mercury": null,
+        "court_of_mitanu": null,
+        "shade_realm_of_correspondence": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -345,
+      "y": -299,
+      "radius": 14
+    },
+    {
+      "id": "mercury",
+      "region": "deep_umbra",
+      "name": [
+        "Меркурий",
+        "Mercury"
+      ],
+      "opens": {
+        "court_of_mitanu": null,
+        "shard_realm_of_correspondence": null,
+        "mus": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -334,
+      "y": -338,
+      "radius": 13
+    },
+    {
+      "id": "mus",
+      "region": "deep_umbra",
+      "name": [
+        "Мус",
+        "Mus"
+      ],
+      "opens": {
+        "mercury": null,
+        "fors_collegis_mercuris": [
+          "с 1450",
+          "from 1450"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -415,
+      "y": -375,
+      "radius": 12
+    },
+    {
+      "id": "fors_collegis_mercuris",
+      "region": "deep_umbra",
+      "name": [
+        "Fors Collegis Mercuris",
+        "Fors Collegis Mercuris"
+      ],
+      "opens": {
+        "mus": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -471,
+      "y": -384,
+      "radius": 11
+    },
+    {
+      "id": "court_of_mitanu",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Митану",
+        "Court of Mitanu"
+      ],
+      "opens": {
+        "mercury": null,
+        "shard_realm_of_correspondence": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_mitanu",
+        "umbra_mercurial_mask_of_mitanu"
+      ],
+      "finds": [
+        "mitanu_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -356,
+      "y": -59,
+      "radius": 13
+    },
+    {
+      "id": "shade_realm_of_correspondence",
+      "region": "deep_umbra",
+      "name": [
+        "Незримый мир Связей",
+        "Shade Realm of Correspondence"
+      ],
+      "opens": {
+        "shard_realm_of_correspondence": null,
+        "first_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -393,
+      "y": -304,
+      "radius": 12
+    },
+    {
+      "id": "court_of_hakahe",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Хакахе",
+        "Court of Hakahe"
+      ],
+      "opens": {
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_hakahe",
+        "umbra_burning_mask_of_hakahe"
+      ],
+      "finds": [
+        "hakahe_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -263,
+      "y": 13,
+      "radius": 11
+    },
+    {
+      "id": "shard_realm_of_life",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Жизни",
+        "Shard Realm of Life"
+      ],
+      "opens": {
+        "true_horizon": null,
+        "venus": null,
+        "court_of_tambiyah": null,
+        "shade_realm_of_life": null,
+        "seasonal_realms": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -376,
+      "y": -174,
+      "radius": 16
+    },
+    {
+      "id": "venus",
+      "region": "deep_umbra",
+      "name": [
+        "Венера",
+        "Venus"
+      ],
+      "opens": {
+        "court_of_tambiyah": null,
+        "shard_realm_of_life": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -406,
+      "y": -104,
+      "radius": 12
+    },
+    {
+      "id": "seasonal_realms",
+      "region": "deep_umbra",
+      "name": [
+        "Сезонные миры",
+        "Seasonal Realms"
+      ],
+      "opens": {
+        "shard_realm_of_life": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -379,
+      "y": -133,
+      "radius": 11
+    },
+    {
+      "id": "court_of_tambiyah",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Тамбии",
+        "Court of Tambiyah"
+      ],
+      "opens": {
+        "venus": null,
+        "shard_realm_of_life": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_tambiyah",
+        "umbra_radiant_dress_of_tambiyah"
+      ],
+      "finds": [
+        "tambiyah_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -410,
+      "y": 34,
+      "radius": 13
+    },
+    {
+      "id": "shade_realm_of_life",
+      "region": "deep_umbra",
+      "name": [
+        "Незримый мир Жизни",
+        "Shade Realm of Life"
+      ],
+      "opens": {
+        "shard_realm_of_life": null,
+        "first_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -337,
+      "y": -231,
+      "radius": 12
+    },
+    {
+      "id": "shard_realm_of_forces",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Сил",
+        "Shard Realm of Forces"
+      ],
+      "opens": {
+        "true_horizon": null,
+        "mars": null,
+        "court_of_nerigal": null,
+        "shade_realm_of_forces": null,
+        "doissetep": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -223,
+      "y": -224,
+      "radius": 16
+    },
+    {
+      "id": "mars",
+      "region": "deep_umbra",
+      "name": [
+        "Марс",
+        "Mars"
+      ],
+      "opens": {
+        "court_of_nerigal": null,
+        "shard_realm_of_forces": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -192,
+      "y": -196,
+      "radius": 12
+    },
+    {
+      "id": "court_of_nerigal",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Неригала",
+        "Court of Nerigal"
+      ],
+      "opens": {
+        "mars": null,
+        "shard_realm_of_forces": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_nerigal",
+        "umbra_burning_horns_of_nerigal"
+      ],
+      "finds": [
+        "nerigal_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -257,
+      "y": -52,
+      "radius": 13
+    },
+    {
+      "id": "shade_realm_of_forces",
+      "region": "deep_umbra",
+      "name": [
+        "Незримый мир Сил",
+        "Shade Realm of Forces"
+      ],
+      "opens": {
+        "shard_realm_of_forces": null,
+        "first_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -275,
+      "y": -189,
+      "radius": 12
+    },
+    {
+      "id": "far_horizon",
+      "region": "deep_umbra",
+      "name": [
+        "Дальний горизонт",
+        "Far Horizon"
+      ],
+      "opens": {
+        "true_horizon": null,
+        "deep_umbra": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -479,
+      "y": -87,
+      "radius": 31
+    },
+    {
+      "id": "court_of_rorg",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Рорга",
+        "Court of Rorg"
+      ],
+      "opens": {
+        "far_horizon": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_rorg",
+        "umbra_ruinous_talons_of_rorg"
+      ],
+      "finds": [
+        "rorg_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -449,
+      "y": 71,
+      "radius": 12
+    },
+    {
+      "id": "shard_realm_of_matter",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Материи",
+        "Shard Realm of Matter"
+      ],
+      "opens": {
+        "deep_umbra": null,
+        "jupiter": null,
+        "court_of_zarok": null,
+        "shade_realm_of_matter": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -419,
+      "y": -182,
+      "radius": 14
+    },
+    {
+      "id": "jupiter",
+      "region": "deep_umbra",
+      "name": [
+        "Юпитер",
+        "Jupiter"
+      ],
+      "opens": {
+        "court_of_zarok": null,
+        "shard_realm_of_matter": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -415,
+      "y": -141,
+      "radius": 12
+    },
+    {
+      "id": "court_of_zarok",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Зарока",
+        "Court of Zarok"
+      ],
+      "opens": {
+        "jupiter": null,
+        "shard_realm_of_matter": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_zarok",
+        "umbra_imperious_crown_of_zarok"
+      ],
+      "finds": [
+        "zarok_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -443,
+      "y": 4,
+      "radius": 13
+    },
+    {
+      "id": "shade_realm_of_matter",
+      "region": "deep_umbra",
+      "name": [
+        "Незримый мир Материи",
+        "Shade Realm of Matter"
+      ],
+      "opens": {
+        "shard_realm_of_matter": null,
+        "first_horizon": null,
+        "hollow_worlds": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -334,
+      "y": -156,
+      "radius": 13
+    },
+    {
+      "id": "shard_realm_of_time",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Времени",
+        "Shard Realm of Time"
+      ],
+      "opens": {
+        "deep_umbra": null,
+        "saturn": null,
+        "court_of_lu_bat": null,
+        "shade_realm_of_time": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -619,
+      "y": -197,
+      "radius": 14
+    },
+    {
+      "id": "saturn",
+      "region": "deep_umbra",
+      "name": [
+        "Сатурн",
+        "Saturn"
+      ],
+      "opens": {
+        "court_of_lu_bat": null,
+        "shard_realm_of_time": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -583,
+      "y": -149,
+      "radius": 12
+    },
+    {
+      "id": "court_of_lu_bat",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Лу-Бата",
+        "Court of Lu-Bat"
+      ],
+      "opens": {
+        "saturn": null,
+        "shard_realm_of_time": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_lu_bat",
+        "umbra_eternal_wings_of_lu_bat"
+      ],
+      "finds": [
+        "lu_bat_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -504,
+      "y": -16,
+      "radius": 13
+    },
+    {
+      "id": "shade_realm_of_time",
+      "region": "deep_umbra",
+      "name": [
+        "Незримый мир Времени",
+        "Shade Realm of Time"
+      ],
+      "opens": {
+        "shard_realm_of_time": null,
+        "first_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -520,
+      "y": -190,
+      "radius": 12
+    },
+    {
+      "id": "shard_realm_of_spirit",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Духа",
+        "Shard Realm of Spirit"
+      ],
+      "opens": {
+        "deep_umbra": null,
+        "uranus": null,
+        "court_of_ruatma": null,
+        "shade_realm_of_spirit": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -517,
+      "y": -347,
+      "radius": 14
+    },
+    {
+      "id": "uranus",
+      "region": "deep_umbra",
+      "name": [
+        "Уран",
+        "Uranus"
+      ],
+      "opens": {
+        "court_of_ruatma": null,
+        "shard_realm_of_spirit": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -600,
+      "y": -309,
+      "radius": 12
+    },
+    {
+      "id": "court_of_ruatma",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Руатмы",
+        "Court of Ruatma"
+      ],
+      "opens": {
+        "uranus": null,
+        "shard_realm_of_spirit": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_ruatma",
+        "umbra_shadowed_stave_of_ruatma"
+      ],
+      "finds": [
+        "ruatma_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -456,
+      "y": -34,
+      "radius": 13
+    },
+    {
+      "id": "shade_realm_of_spirit",
+      "region": "deep_umbra",
+      "name": [
+        "Незримый мир Духа",
+        "Shade Realm of Spirit"
+      ],
+      "opens": {
+        "shard_realm_of_spirit": null,
+        "first_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -434,
+      "y": -340,
+      "radius": 12
+    },
+    {
+      "id": "shard_realm_of_mind",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Разума",
+        "Shard Realm of Mind"
+      ],
+      "opens": {
+        "deep_umbra": null,
+        "neptune": null,
+        "court_of_shantar": null,
+        "shade_realm_of_mind": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -429,
+      "y": -263,
+      "radius": 14
+    },
+    {
+      "id": "neptune",
+      "region": "deep_umbra",
+      "name": [
+        "Нептун",
+        "Neptune"
+      ],
+      "opens": {
+        "court_of_shantar": null,
+        "shard_realm_of_mind": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -475,
+      "y": -312,
+      "radius": 12
+    },
+    {
+      "id": "court_of_shantar",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Шантара",
+        "Court of Shantar"
+      ],
+      "opens": {
+        "neptune": null,
+        "shard_realm_of_mind": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_shantar",
+        "umbra_dancing_loom_of_shantar"
+      ],
+      "finds": [
+        "shantar_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -310,
+      "y": -41,
+      "radius": 13
+    },
+    {
+      "id": "shade_realm_of_mind",
+      "region": "deep_umbra",
+      "name": [
+        "Незримый мир Разума",
+        "Shade Realm of Mind"
+      ],
+      "opens": {
+        "shard_realm_of_mind": null,
+        "first_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -424,
+      "y": -224,
+      "radius": 12
+    },
+    {
+      "id": "shard_realm_of_entropy",
+      "region": "deep_umbra",
+      "name": [
+        "Отколовшийся мир Энтропии",
+        "Shard Realm of Entropy"
+      ],
+      "opens": {
+        "deep_umbra": null,
+        "pluto": null,
+        "court_of_meros": null,
+        "shade_realm_of_entropy": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -559,
+      "y": -181,
+      "radius": 14
+    },
+    {
+      "id": "pluto",
+      "region": "deep_umbra",
+      "name": [
+        "Плутон",
+        "Pluto"
+      ],
+      "opens": {
+        "court_of_meros": null,
+        "shard_realm_of_entropy": null,
+        "cerberus": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -583,
+      "y": -218,
+      "radius": 13
+    },
+    {
+      "id": "cerberus",
+      "region": "deep_umbra",
+      "name": [
+        "Цербер",
+        "Cerberus"
+      ],
+      "opens": {
+        "pluto": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -621,
+      "y": -257,
+      "radius": 11
+    },
+    {
+      "id": "court_of_meros",
+      "region": "spirit_wilds",
+      "name": [
+        "Двор Мероса",
+        "Court of Meros"
+      ],
+      "opens": {
+        "pluto": null,
+        "shard_realm_of_entropy": null,
+        "aetherial_realm": null
+      },
+      "actions": [
+        "umbra_commune_meros",
+        "umbra_whispering_ankh_of_meros"
+      ],
+      "finds": [
+        "meros_gift"
+      ],
+      "tags": [
+        "has_umbra_ruler"
+      ],
+      "x": -485,
+      "y": 28,
+      "radius": 13
+    },
+    {
+      "id": "shade_realm_of_entropy",
+      "region": "deep_umbra",
+      "name": [
+        "Незримый мир Энтропии",
+        "Shade Realm of Entropy"
+      ],
+      "opens": {
+        "shard_realm_of_entropy": null,
+        "first_horizon": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -456,
+      "y": -198,
+      "radius": 12
+    },
+    {
+      "id": "weaver_reaches",
+      "region": "deep_umbra",
+      "name": [
+        "Просторы Ткачихи",
+        "Weaver Reaches"
+      ],
+      "opens": {
+        "court_of_katanka_sonnak": null,
+        "court_of_sokhta": null,
+        "deep_umbra": null,
+        "the_homeland_of_the_wendigo": null
+      },
+      "actions": [
+        "umbra_weaver_possesion"
+      ],
+      "finds": [
+        "weaver_possesion_chance"
+      ],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_eventful_umbra_location"
+      ],
+      "x": -519,
+      "y": -145,
+      "radius": 14
+    },
+    {
+      "id": "wyld_reaches",
+      "region": "deep_umbra",
+      "name": [
+        "Просторы Вильда",
+        "Wyld Reaches"
+      ],
+      "opens": {
+        "court_of_katanka_sonnak": null,
+        "court_of_sokhta": null,
+        "deep_umbra": null,
+        "the_homeland_of_the_wendigo": null
+      },
+      "actions": [
+        "umbra_wyld_possesion"
+      ],
+      "finds": [
+        "wyld_possesion_chance"
+      ],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_eventful_umbra_location"
+      ],
+      "x": -455,
+      "y": -141,
+      "radius": 14
+    },
+    {
+      "id": "wyrm_reaches",
+      "region": "deep_umbra",
+      "name": [
+        "Просторы Вирма",
+        "Wyrm Reaches"
+      ],
+      "opens": {
+        "court_of_katanka_sonnak": null,
+        "court_of_sokhta": null,
+        "deep_umbra": null,
+        "the_homeland_of_the_wendigo": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location",
+        "in_eventful_umbra_location"
+      ],
+      "x": -485,
+      "y": -170,
+      "radius": 14
+    },
+    {
+      "id": "deep_umbra",
+      "region": "deep_umbra",
+      "name": [
+        "Глубокая Умбра",
+        "Deep Umbra"
+      ],
+      "opens": {
+        "far_horizon": null,
+        "central_duchy": null,
+        "copernicus_research_center": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ],
+        "heaven": null,
+        "qlippoth": null,
+        "weaver_reaches": null,
+        "wyld_reaches": null,
+        "wyrm_reaches": null,
+        "shard_realm_of_matter": null,
+        "shard_realm_of_time": null,
+        "shard_realm_of_spirit": null,
+        "shard_realm_of_mind": null,
+        "shard_realm_of_entropy": null
+      },
+      "actions": [],
+      "finds": [
+        "pet_amoeba"
+      ],
+      "tags": [],
+      "x": -495,
+      "y": -250,
+      "radius": 39
+    },
+    {
+      "id": "central_duchy",
+      "region": "deep_umbra",
+      "name": [
+        "Центральное герцогство",
+        "Central Duchy"
+      ],
+      "opens": {
+        "deep_umbra": null,
+        "black_spiral_labyrinth": null,
+        "abyss": null,
+        "calumn": null,
+        "maeljin_duchies": null,
+        "earth_pit": null,
+        "elemental_duchies": null
+      },
+      "actions": [
+        "umbra_bow_to_wyrm"
+      ],
+      "finds": [
+        "temple_obscura"
+      ],
+      "tags": [
+        "in_malfeas",
+        "in_dangerous_umbra_location",
+        "in_wyrm_trap_umbra_location"
+      ],
+      "x": -573,
+      "y": -99,
+      "radius": 18
+    },
+    {
+      "id": "maeljin_duchies",
+      "region": "deep_umbra",
+      "name": [
+        "Герцогства маэлджинов",
+        "Maeljin Duchies"
+      ],
+      "opens": {
+        "central_duchy": null,
+        "border_duchies": null
+      },
+      "actions": [
+        "umbra_bow_to_wyrm"
+      ],
+      "finds": [
+        "maeljingifts_xp"
+      ],
+      "tags": [
+        "in_malfeas",
+        "in_dangerous_umbra_location",
+        "in_wyrm_trap_umbra_location"
+      ],
+      "x": -671,
+      "y": -112,
+      "radius": 12
+    },
+    {
+      "id": "border_duchies",
+      "region": "deep_umbra",
+      "name": [
+        "Пограничные герцогства",
+        "Border Duchies"
+      ],
+      "opens": {
+        "maeljin_duchies": null
+      },
+      "actions": [
+        "umbra_bow_to_wyrm"
+      ],
+      "finds": [
+        "bane_maa"
+      ],
+      "tags": [
+        "in_malfeas",
+        "in_dangerous_umbra_location",
+        "in_wyrm_trap_umbra_location"
+      ],
+      "x": -677,
+      "y": -168,
+      "radius": 11
+    },
+    {
+      "id": "earth_pit",
+      "region": "deep_umbra",
+      "name": [
+        "Земляная яма",
+        "Earth Pit"
+      ],
+      "opens": {
+        "central_duchy": null
+      },
+      "actions": [
+        "umbra_bow_to_wyrm"
+      ],
+      "finds": [
+        "wyrm_fetish"
+      ],
+      "tags": [
+        "in_malfeas",
+        "in_dangerous_umbra_location",
+        "in_wyrm_trap_umbra_location"
+      ],
+      "x": -627,
+      "y": -133,
+      "radius": 11
+    },
+    {
+      "id": "elemental_duchies",
+      "region": "deep_umbra",
+      "name": [
+        "Элементальные герцогства",
+        "Elemental Duchies"
+      ],
+      "opens": {
+        "central_duchy": null
+      },
+      "actions": [
+        "umbra_bow_to_wyrm"
+      ],
+      "finds": [
+        "elemental_bane"
+      ],
+      "tags": [
+        "in_malfeas",
+        "in_dangerous_umbra_location",
+        "in_wyrm_trap_umbra_location"
+      ],
+      "x": -575,
+      "y": -44,
+      "radius": 11
+    },
+    {
+      "id": "black_spiral_labyrinth",
+      "region": "deep_umbra",
+      "name": [
+        "Лабиринт Чёрной Спирали",
+        "Black Spiral Labyrinth"
+      ],
+      "opens": {
+        "central_duchy": null,
+        "the_former_homeland_of_the_white_howlers": null
+      },
+      "actions": [
+        "umbra_bow_to_wyrm"
+      ],
+      "finds": [
+        "wyrm_fetish",
+        "prelude_to_apocalypse"
+      ],
+      "tags": [
+        "in_malfeas",
+        "in_dangerous_umbra_location",
+        "in_eventful_umbra_location",
+        "in_wyrm_trap_umbra_location"
+      ],
+      "x": -624,
+      "y": -71,
+      "radius": 12
+    },
+    {
+      "id": "copernicus_research_center",
+      "region": "deep_umbra",
+      "name": [
+        "Исследовательский центр «Коперник»",
+        "Copernicus Research Center"
+      ],
+      "opens": {
+        "deep_umbra": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -527,
+      "y": -385,
+      "radius": 11
+    },
+    {
+      "id": "heaven",
+      "region": "deep_umbra",
+      "name": [
+        "Небеса",
+        "Paradise"
+      ],
+      "opens": {
+        "epiphamy": null,
+        "deep_umbra": null
+      },
+      "actions": [],
+      "finds": [
+        "heaven_expedition"
+      ],
+      "tags": [],
+      "x": -438,
+      "y": -302,
+      "radius": 12
+    },
+    {
+      "id": "dreamtime",
+      "region": "penumbra",
+      "name": [
+        "Время снов",
+        "Dreamtime"
+      ],
+      "opens": {
+        "earth": null,
+        "near_dreaming": null,
+        "the_homeland_of_the_bunyip": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 180,
+      "y": -63,
+      "radius": 13
+    },
+    {
+      "id": "chimare",
+      "region": "dreaming",
+      "name": [
+        "Химар",
+        "Chimare"
+      ],
+      "opens": {
+        "earth": null,
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 158,
+      "y": -192,
+      "radius": 12
+    },
+    {
+      "id": "demesne",
+      "region": "dreaming",
+      "name": [
+        "Поместье",
+        "Demesne"
+      ],
+      "opens": {
+        "earth": null,
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 294,
+      "y": -64,
+      "radius": 12
+    },
+    {
+      "id": "near_dreaming",
+      "region": "dreaming",
+      "name": [
+        "Ближние Грёзы",
+        "Near Dreaming"
+      ],
+      "opens": {
+        "dreamtime": null,
+        "earth": null,
+        "vale_of_mists": null,
+        "slumbering_oceans": null,
+        "the_homeland_of_the_stargazers": null,
+        "blotkeldur": null,
+        "wyldweir": null,
+        "great_chasm": null,
+        "lake_of_sorrows": null,
+        "rivers_of_phantasia": null,
+        "seas_of_dream": null,
+        "dream_burrow": null,
+        "madness_realm": null,
+        "meridianus": null,
+        "spawning_fields": null,
+        "maharaurava": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 303,
+      "y": -166,
+      "radius": 36
+    },
+    {
+      "id": "far_dreaming",
+      "region": "dreaming",
+      "name": [
+        "Дальние Грёзы",
+        "Far Dreaming"
+      ],
+      "opens": {
+        "vale_of_mists": null,
+        "slumbering_oceans": null,
+        "kureksarra": null,
+        "rubezhal": null,
+        "capecia": null,
+        "irrgarten": null,
+        "arike": null,
+        "hieronymus_continuum": null,
+        "arawns_forge": null,
+        "great_dream_forest": null,
+        "splintered_mountains": null,
+        "mistweir": null,
+        "spawning_fields": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 449,
+      "y": -305,
+      "radius": 33
+    },
+    {
+      "id": "deep_dreaming",
+      "region": "dreaming",
+      "name": [
+        "Глубокие Грёзы",
+        "Deep Dreaming"
+      ],
+      "opens": {
+        "arcadia": [
+          "эпоха фей < 3",
+          "fae era < 3"
+        ],
+        "myrmitown": [
+          "эпоха фей ≥ 3",
+          "fae era ≥ 3"
+        ],
+        "the_tunnels": [
+          "эпоха фей ≥ 3",
+          "fae era ≥ 3"
+        ],
+        "balloon": [
+          "эпоха фей ≥ 3",
+          "fae era ≥ 3"
+        ],
+        "vale_of_mists": null,
+        "slumbering_oceans": null,
+        "wastelands": null,
+        "brobdingnag": null,
+        "great_engine": null,
+        "fin_bheara": null,
+        "mistweir": null,
+        "sea_of_silver": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 528,
+      "y": -124,
+      "radius": 34
+    },
+    {
+      "id": "arcadia",
+      "region": "dreaming",
+      "name": [
+        "Аркадия",
+        "Arcadia"
+      ],
+      "opens": {
+        "sea_of_silver": null,
+        "distant_cities": null,
+        "hy_brasil": null,
+        "shard_realm_of_prime": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 286,
+      "y": -104,
+      "radius": 14
+    },
+    {
+      "id": "kingdom_of_dan",
+      "region": "dreaming",
+      "name": [
+        "Королевство Дан",
+        "Kingdom of Dán"
+      ],
+      "opens": {
+        "sea_of_silver": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 456,
+      "y": -68,
+      "radius": 11
+    },
+    {
+      "id": "kureksarra",
+      "region": "dreaming",
+      "name": [
+        "Курексарра",
+        "Kureksarra"
+      ],
+      "opens": {
+        "far_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 458,
+      "y": -397,
+      "radius": 11
+    },
+    {
+      "id": "rubezhal",
+      "region": "dreaming",
+      "name": [
+        "Рюбецаль",
+        "Rubezhal"
+      ],
+      "opens": {
+        "far_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 403,
+      "y": -269,
+      "radius": 11
+    },
+    {
+      "id": "capecia",
+      "region": "dreaming",
+      "name": [
+        "Капеция",
+        "Capecia"
+      ],
+      "opens": {
+        "far_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 358,
+      "y": -335,
+      "radius": 11
+    },
+    {
+      "id": "irrgarten",
+      "region": "dreaming",
+      "name": [
+        "Ирргартен",
+        "Irrgarten"
+      ],
+      "opens": {
+        "far_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 594,
+      "y": -355,
+      "radius": 11
+    },
+    {
+      "id": "arike",
+      "region": "dreaming",
+      "name": [
+        "Арикэ",
+        "Ariké"
+      ],
+      "opens": {
+        "far_dreaming": null,
+        "snail_graveyards": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 370,
+      "y": -374,
+      "radius": 12
+    },
+    {
+      "id": "myrmitown",
+      "region": "dreaming",
+      "name": [
+        "Мирмиград",
+        "Myrmitown"
+      ],
+      "opens": {
+        "deep_dreaming": null,
+        "the_tunnels": [
+          "эпоха фей ≥ 3",
+          "fae era ≥ 3"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 644,
+      "y": -186,
+      "radius": 12
+    },
+    {
+      "id": "the_tunnels",
+      "region": "dreaming",
+      "name": [
+        "Туннели",
+        "The Tunnels"
+      ],
+      "opens": {
+        "deep_dreaming": null,
+        "myrmitown": [
+          "эпоха фей ≥ 3",
+          "fae era ≥ 3"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 560,
+      "y": -210,
+      "radius": 12
+    },
+    {
+      "id": "balloon",
+      "region": "dreaming",
+      "name": [
+        "Воздушный шар",
+        "Balloon"
+      ],
+      "opens": {
+        "deep_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 643,
+      "y": -133,
+      "radius": 11
+    },
+    {
+      "id": "vale_of_mists",
+      "region": "dreaming",
+      "name": [
+        "Долина туманов",
+        "Vale of Mists"
+      ],
+      "opens": {
+        "near_dreaming": null,
+        "far_dreaming": null,
+        "mistweir": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 439,
+      "y": -245,
+      "radius": 13
+    },
+    {
+      "id": "fields_behind",
+      "region": "dreaming",
+      "name": [
+        "Запредельные поля",
+        "Fields Behind"
+      ],
+      "opens": {
+        "vale_of_mists": null,
+        "bullydale_wastes": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 417,
+      "y": -356,
+      "radius": 12
+    },
+    {
+      "id": "bullydale_wastes",
+      "region": "dreaming",
+      "name": [
+        "Задиристые пустоши",
+        "Bullydale Wastes"
+      ],
+      "opens": {
+        "fields_behind": null,
+        "low_dukedoms": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": 393,
+      "y": -324,
+      "radius": 12
+    },
+    {
+      "id": "low_dukedoms",
+      "region": "dreaming",
+      "name": [
+        "Низшие герцогства",
+        "Low Dukedoms"
+      ],
+      "opens": {
+        "bullydale_wastes": null,
+        "splintered_mountains": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": 480,
+      "y": -255,
+      "radius": 12
+    },
+    {
+      "id": "blotkeldur",
+      "region": "dreaming",
+      "name": [
+        "Блоткелдур",
+        "Blotkeldur"
+      ],
+      "opens": {
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": 264,
+      "y": -225,
+      "radius": 11
+    },
+    {
+      "id": "wastelands",
+      "region": "dreaming",
+      "name": [
+        "Пустоши",
+        "Wastelands"
+      ],
+      "opens": {
+        "deep_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": 504,
+      "y": -178,
+      "radius": 11
+    },
+    {
+      "id": "hieronymus_continuum",
+      "region": "dreaming",
+      "name": [
+        "Континуум Иеронима",
+        "Hieronymus Continuum"
+      ],
+      "opens": {
+        "far_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 500,
+      "y": -401,
+      "radius": 11
+    },
+    {
+      "id": "wyldweir",
+      "region": "dreaming",
+      "name": [
+        "Вильдвейр",
+        "Wyldweir"
+      ],
+      "opens": {
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 419,
+      "y": -160,
+      "radius": 11
+    },
+    {
+      "id": "brobdingnag",
+      "region": "dreaming",
+      "name": [
+        "Бробдингнаг",
+        "Brobdingnag"
+      ],
+      "opens": {
+        "deep_dreaming": null
+      },
+      "actions": [],
+      "finds": [
+        "dnt_giants"
+      ],
+      "tags": [],
+      "x": 526,
+      "y": -65,
+      "radius": 11
+    },
+    {
+      "id": "arawns_forge",
+      "region": "dreaming",
+      "name": [
+        "Кузня Аравна",
+        "Arawn's Forge"
+      ],
+      "opens": {
+        "far_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 524,
+      "y": -286,
+      "radius": 11
+    },
+    {
+      "id": "great_dream_forest",
+      "region": "dreaming",
+      "name": [
+        "Великий лес снов",
+        "Great Dream Forest"
+      ],
+      "opens": {
+        "far_dreaming": null,
+        "discordant_woods": null,
+        "sea_of_sorrow": null,
+        "forest_of_lies": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 552,
+      "y": -324,
+      "radius": 14
+    },
+    {
+      "id": "discordant_woods",
+      "region": "dreaming",
+      "name": [
+        "Диссонирующий лес",
+        "Discordant Woods"
+      ],
+      "opens": {
+        "great_dream_forest": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 549,
+      "y": -370,
+      "radius": 11
+    },
+    {
+      "id": "great_chasm",
+      "region": "dreaming",
+      "name": [
+        "Великая пропасть",
+        "Great Chasm"
+      ],
+      "opens": {
+        "near_dreaming": null
+      },
+      "actions": [
+        "umbra_caliburn"
+      ],
+      "finds": [
+        "caliburn_unlock"
+      ],
+      "tags": [],
+      "x": 399,
+      "y": -75,
+      "radius": 11
+    },
+    {
+      "id": "great_engine",
+      "region": "dreaming",
+      "name": [
+        "Великий механизм",
+        "Great Engine"
+      ],
+      "opens": {
+        "deep_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 594,
+      "y": -195,
+      "radius": 11
+    },
+    {
+      "id": "lake_of_sorrows",
+      "region": "dreaming",
+      "name": [
+        "Озеро скорби",
+        "Lake of Sorrows"
+      ],
+      "opens": {
+        "near_dreaming": null,
+        "distant_cities": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 383,
+      "y": -123,
+      "radius": 12
+    },
+    {
+      "id": "sea_of_sorrow",
+      "region": "dreaming",
+      "name": [
+        "Море печали",
+        "Sea of Sorrow"
+      ],
+      "opens": {
+        "great_dream_forest": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 607,
+      "y": -295,
+      "radius": 11
+    },
+    {
+      "id": "rivers_of_phantasia",
+      "region": "dreaming",
+      "name": [
+        "Реки фантазии",
+        "Rivers of Phantasia"
+      ],
+      "opens": {
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 313,
+      "y": -304,
+      "radius": 11
+    },
+    {
+      "id": "seas_of_dream",
+      "region": "dreaming",
+      "name": [
+        "Моря снов",
+        "Seas of Dream"
+      ],
+      "opens": {
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 374,
+      "y": -236,
+      "radius": 11
+    },
+    {
+      "id": "slumbering_oceans",
+      "region": "dreaming",
+      "name": [
+        "Дремлющие океаны",
+        "Slumbering Oceans"
+      ],
+      "opens": {
+        "near_dreaming": null,
+        "far_dreaming": null,
+        "deep_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 456,
+      "y": -209,
+      "radius": 13
+    },
+    {
+      "id": "splintered_mountains",
+      "region": "dreaming",
+      "name": [
+        "Расколотые горы",
+        "Splintered Mountains"
+      ],
+      "opens": {
+        "far_dreaming": null,
+        "middlemarch": null,
+        "chakravada": null,
+        "low_dukedoms": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 497,
+      "y": -216,
+      "radius": 14
+    },
+    {
+      "id": "middlemarch",
+      "region": "dreaming",
+      "name": [
+        "Миддлмарк",
+        "Middlemarch"
+      ],
+      "opens": {
+        "splintered_mountains": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 469,
+      "y": -117,
+      "radius": 11
+    },
+    {
+      "id": "chakravada",
+      "region": "dreaming",
+      "name": [
+        "Чакравада",
+        "Chakravada"
+      ],
+      "opens": {
+        "splintered_mountains": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 476,
+      "y": -155,
+      "radius": 11
+    },
+    {
+      "id": "goblin_market",
+      "region": "dreaming",
+      "name": [
+        "Гоблинский рынок",
+        "Goblin Market"
+      ],
+      "opens": {
+        "fin_bheara": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 656,
+      "y": -284,
+      "radius": 11
+    },
+    {
+      "id": "distant_cities",
+      "region": "dreaming",
+      "name": [
+        "Далёкие города",
+        "Distant Cities"
+      ],
+      "opens": {
+        "lake_of_sorrows": null,
+        "arcadia": [
+          "эпоха фей < 3",
+          "fae era < 3"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 381,
+      "y": -164,
+      "radius": 12
+    },
+    {
+      "id": "fin_bheara",
+      "region": "dreaming",
+      "name": [
+        "Фин-Беара",
+        "Fin Bheara"
+      ],
+      "opens": {
+        "mistweir": null,
+        "goblin_market": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 620,
+      "y": -245,
+      "radius": 12
+    },
+    {
+      "id": "mistweir",
+      "region": "dreaming",
+      "name": [
+        "Миствейр",
+        "Mistweir"
+      ],
+      "opens": {
+        "far_dreaming": null,
+        "deep_dreaming": null,
+        "fin_bheara": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 573,
+      "y": -247,
+      "radius": 13
+    },
+    {
+      "id": "dream_burrow",
+      "region": "dreaming",
+      "name": [
+        "Нора снов",
+        "Dream-Burrow"
+      ],
+      "opens": {
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 314,
+      "y": -253,
+      "radius": 11
+    },
+    {
+      "id": "madness_realm",
+      "region": "dreaming",
+      "name": [
+        "Мир безумия",
+        "Madness Realm"
+      ],
+      "opens": {
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": 336,
+      "y": -94,
+      "radius": 11
+    },
+    {
+      "id": "meridianus",
+      "region": "dreaming",
+      "name": [
+        "Меридиан",
+        "Meridianus"
+      ],
+      "opens": {
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": 271,
+      "y": -276,
+      "radius": 11
+    },
+    {
+      "id": "sea_of_silver",
+      "region": "dreaming",
+      "name": [
+        "Море серебра",
+        "Sea of Silver"
+      ],
+      "opens": {
+        "deep_dreaming": null,
+        "arcadia": [
+          "эпоха фей < 3",
+          "fae era < 3"
+        ],
+        "winterweir": null,
+        "kingdom_of_dan": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 429,
+      "y": -122,
+      "radius": 14
+    },
+    {
+      "id": "snail_graveyards",
+      "region": "dreaming",
+      "name": [
+        "Кладбища улиток",
+        "Snail Graveyards"
+      ],
+      "opens": {
+        "arike": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 402,
+      "y": -417,
+      "radius": 11
+    },
+    {
+      "id": "spawning_fields",
+      "region": "dreaming",
+      "name": [
+        "Поля порождения",
+        "Spawning Fields"
+      ],
+      "opens": {
+        "near_dreaming": null,
+        "far_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 367,
+      "y": -278,
+      "radius": 12
+    },
+    {
+      "id": "tenebrous_realm",
+      "region": "dreaming",
+      "name": [
+        "Королевство ужаса",
+        "Tenebrous Realm"
+      ],
+      "opens": {
+        "deep_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": 105,
+      "y": 360,
+      "radius": 11,
+      "special": true
+    },
+    {
+      "id": "winterweir",
+      "region": "dreaming",
+      "name": [
+        "Винтервейр",
+        "Winterweir"
+      ],
+      "opens": {
+        "sea_of_silver": null,
+        "forest_of_lies": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": 403,
+      "y": -212,
+      "radius": 12
+    },
+    {
+      "id": "forest_of_lies",
+      "region": "dreaming",
+      "name": [
+        "Лес лжи",
+        "Forest of Lies"
+      ],
+      "opens": {
+        "great_dream_forest": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 517,
+      "y": -250,
+      "radius": 11
+    },
+    {
+      "id": "maharaurava",
+      "region": "dreaming",
+      "name": [
+        "Махараурава",
+        "Mahâraurava"
+      ],
+      "opens": {
+        "near_dreaming": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": 242,
+      "y": -171,
+      "radius": 11
+    },
+    {
+      "id": "digital_web",
+      "region": "penumbra",
+      "name": [
+        "Цифровая сеть",
+        "Digital Web"
+      ],
+      "opens": {
+        "earth": null,
+        "cyberrealm": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ]
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -191,
+      "y": 60,
+      "radius": 12
+    },
+    {
+      "id": "hollow_worlds",
+      "region": "penumbra",
+      "name": [
+        "Полые миры",
+        "Hollow Worlds"
+      ],
+      "opens": {
+        "shade_realm_of_matter": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -133,
+      "y": -114,
+      "radius": 11
+    },
+    {
+      "id": "mirror_zone",
+      "region": "zone",
+      "name": [
+        "Зеркальная зона",
+        "Mirror Zone"
+      ],
+      "opens": {
+        "astral_plane": null,
+        "spirit_wilds": null,
+        "shadowlands": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": -52,
+      "y": 360,
+      "radius": 13,
+      "special": true
+    },
+    {
+      "id": "null_zone",
+      "region": "zone",
+      "name": [
+        "Тропы Древних",
+        "Paths of the Wyck"
+      ],
+      "opens": {
+        "earth": null,
+        "midrealm": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_eventful_umbra_location"
+      ],
+      "x": 0,
+      "y": 360,
+      "radius": 12,
+      "special": true
+    },
+    {
+      "id": "yomi_wan",
+      "region": "underworld",
+      "name": [
+        "Ад Йоми",
+        "Yomi Hell"
+      ],
+      "opens": {
+        "earth": null,
+        "kakuri": null,
+        "wicked_city": [
+          "с эпохи «Последние ночи»",
+          "Final Nights era or later"
+        ],
+        "hell_of_burrowing_maggots": null,
+        "hell_of_being_skinned_alive": null,
+        "hell_of_boiling_oil": null,
+        "hell_of_bitter_truth": null,
+        "hell_of_spiked_chains": [
+          "до 1301",
+          "before 1301"
+        ]
+      },
+      "actions": [],
+      "finds": [
+        "investments_of_soul"
+      ],
+      "tags": [
+        "in_yomi",
+        "in_dangerous_umbra_location"
+      ],
+      "x": 161,
+      "y": 228,
+      "radius": 33,
+      "special": true
+    },
+    {
+      "id": "kakuri",
+      "region": "underworld",
+      "name": [
+        "Какури",
+        "Kakuri"
+      ],
+      "opens": {
+        "yomi_wan": null
+      },
+      "actions": [],
+      "finds": [
+        "investments_of_soul"
+      ],
+      "tags": [
+        "in_yomi",
+        "in_dangerous_umbra_location"
+      ],
+      "x": 104,
+      "y": 275,
+      "radius": 11
+    },
+    {
+      "id": "wicked_city",
+      "region": "underworld",
+      "name": [
+        "Город чудищ",
+        "Wicked City"
+      ],
+      "opens": {
+        "yomi_wan": null,
+        "cyberrealm": null
+      },
+      "actions": [],
+      "finds": [
+        "investments_of_soul"
+      ],
+      "tags": [
+        "in_yomi",
+        "in_dangerous_umbra_location"
+      ],
+      "x": 55,
+      "y": 247,
+      "radius": 12
+    },
+    {
+      "id": "hell_of_burrowing_maggots",
+      "region": "underworld",
+      "name": [
+        "Ад роящихся личинок",
+        "Hell of Burrowing Maggots"
+      ],
+      "opens": {
+        "yomi_wan": null
+      },
+      "actions": [],
+      "finds": [
+        "investments_of_soul"
+      ],
+      "tags": [
+        "in_yomi",
+        "in_dangerous_umbra_location"
+      ],
+      "x": 196,
+      "y": 317,
+      "radius": 11
+    },
+    {
+      "id": "hell_of_being_skinned_alive",
+      "region": "underworld",
+      "name": [
+        "Ад живодёрства",
+        "Hell of Being Skinned Alive"
+      ],
+      "opens": {
+        "yomi_wan": null
+      },
+      "actions": [],
+      "finds": [
+        "investments_of_soul"
+      ],
+      "tags": [
+        "in_yomi",
+        "in_dangerous_umbra_location"
+      ],
+      "x": 181,
+      "y": 161,
+      "radius": 11
+    },
+    {
+      "id": "hell_of_boiling_oil",
+      "region": "underworld",
+      "name": [
+        "Ад кипящего масла",
+        "Hell of Boiling Oil"
+      ],
+      "opens": {
+        "yomi_wan": null
+      },
+      "actions": [],
+      "finds": [
+        "investments_of_soul"
+      ],
+      "tags": [
+        "in_yomi",
+        "in_dangerous_umbra_location"
+      ],
+      "x": 143,
+      "y": 313,
+      "radius": 11
+    },
+    {
+      "id": "hell_of_bitter_truth",
+      "region": "underworld",
+      "name": [
+        "Ад горькой правды",
+        "Hell of Bitter Truth"
+      ],
+      "opens": {
+        "yomi_wan": null
+      },
+      "actions": [],
+      "finds": [
+        "investments_of_soul"
+      ],
+      "tags": [
+        "in_yomi",
+        "in_dangerous_umbra_location"
+      ],
+      "x": 134,
+      "y": 177,
+      "radius": 11
+    },
+    {
+      "id": "hell_of_spiked_chains",
+      "region": "underworld",
+      "name": [
+        "Ад шипастых цепей",
+        "Hell of Spiked Chains"
+      ],
+      "opens": {
+        "yomi_wan": null
+      },
+      "actions": [],
+      "finds": [
+        "investments_of_soul"
+      ],
+      "tags": [
+        "in_yomi",
+        "in_dangerous_umbra_location"
+      ],
+      "x": 103,
+      "y": 223,
+      "radius": 11
+    },
+    {
+      "id": "qlippoth",
+      "region": "deep_umbra",
+      "name": [
+        "Клипот",
+        "Qlippoth"
+      ],
+      "opens": {
+        "deep_umbra": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [
+        "in_dangerous_umbra_location"
+      ],
+      "x": -565,
+      "y": -350,
+      "radius": 11
+    },
+    {
+      "id": "doissetep",
+      "region": "deep_umbra",
+      "name": [
+        "Дуассет",
+        "Doissetep"
+      ],
+      "opens": {
+        "shard_realm_of_forces": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -238,
+      "y": -186,
+      "radius": 11
+    },
+    {
+      "id": "hive_realm",
+      "region": "deep_umbra",
+      "name": [
+        "Мир улья",
+        "Hive Realm"
+      ],
+      "opens": {
+        "deep_umbra": null
+      },
+      "actions": [],
+      "finds": [],
+      "tags": [],
+      "x": -105,
+      "y": 360,
+      "radius": 11,
+      "special": true
+    }
+  ],
+  "actions": {
+    "umbra_place_periphery": [
+      "Поймать Периферию",
+      "Catching the Periphery"
+    ],
+    "umbra_place_glen": [
+      "Отдохнуть в Лощине",
+      "Rest in a Glen"
+    ],
+    "umbra_place_blight": [
+      "Тренироваться в Погибели",
+      "Training in Blight"
+    ],
+    "umbra_place_broken_lands": [
+      "Исследовать Разрушенные земли",
+      "Explore the Broken Lands"
+    ],
+    "umbra_place_hellhole": [
+      "Отдохнуть Адской яме",
+      "Rest in a Hellhole"
+    ],
+    "umbra_place_broken_mirror": [
+      "Пройти Разбитое зеркало",
+      "Passing the Broken Mirror"
+    ],
+    "umbra_place_earth": [
+      "Вернуться на Землю",
+      "Return to Earth"
+    ],
+    "umbra_manipulate_the_gauntlet": [
+      "Манипулировать Барьером",
+      "Manipulate the Gauntlet"
+    ],
+    "umbra_manipulate_the_shroud": [
+      "Манипулировать Завесой",
+      "Manipulate the Shroud"
+    ],
+    "umbra_learning_train_start": [
+      "Начать обучение учёности",
+      "Start Learning Training"
+    ],
+    "umbra_diplomacy_train_start": [
+      "Начать обучение дипломатии",
+      "Start Diplomacy Training"
+    ],
+    "umbra_intrigue_train_start": [
+      "Начать обучение интригам",
+      "Start Intrigue Training"
+    ],
+    "umbra_search_invention_start": [
+      "Начать поиск изобретений",
+      "Start Inventions Searching"
+    ],
+    "umbra_search_innovation_start": [
+      "Начать поиск инноваций",
+      "Start Innovation Searching"
+    ],
+    "umbra_stewardship_train_start": [
+      "Начать обучение управлению",
+      "Start Stewardship Training"
+    ],
+    "umbra_bow_to_wyrm": [
+      "Поклониться Великому змею!",
+      "Bow to the Grand Serpent!"
+    ],
+    "umbra_martial_train_start": [
+      "Начать обучение военному делу",
+      "Start Martial Training"
+    ],
+    "umbra_gain_commander_trait": [
+      "Изучить стратегию",
+      "Learn Strategies"
+    ],
+    "umbra_place_shadowlands": [
+      "Остаться в Загробном мире",
+      "Stay in Shadowlands"
+    ],
+    "umbra_place_dark_kingdom": [
+      "Вернуться в Тёмное королевство",
+      "Return to a Dark Kingdom"
+    ],
+    "umbra_recruit_wraith": [
+      "Заплатить жнецу",
+      "Pay a Reaper"
+    ],
+    "umbra_collect_artifact_pieces_start": [
+      "Начать приключение в Вихрях",
+      "Start Adventure into Maelstroms"
+    ],
+    "umbra_hire_artificer": [
+      "Нанять мастера",
+      "Hire Artificer"
+    ],
+    "umbra_commune_charon": [
+      "Поговорить с Хароном",
+      "Commune with Charon"
+    ],
+    "umbra_place_onyx_tower": [
+      "Поклониться Ониксовой башне",
+      "Bow at the Onyx Tower"
+    ],
+    "umbra_place_veinous_stair": [
+      "Пробраться на Венозную лестницу",
+      "Sneak into the Veinous Stair"
+    ],
+    "umbra_place_seat": [
+      "Посетить Троны",
+      "Visit the Seats"
+    ],
+    "umbra_place_seat_of_fate": [
+      "Посетить Трон судьбы",
+      "Visit the Seat of Fate"
+    ],
+    "umbra_commune_yuhuang": [
+      "Поговорить с Юй Хуан",
+      "Commune with Yu Huang"
+    ],
+    "umbra_place_jade_palace": [
+      "Посетить Нефритовый дворец",
+      "Visit the Jade Palace"
+    ],
+    "umbra_place_oblivion": [
+      "Покончить с жизнью в Забвении",
+      "Suicide in Oblivion"
+    ],
+    "umbra_bow_to_demon": [
+      "Принести жертву демонам",
+      "Sacrifice for Demons"
+    ],
+    "umbra_gaia_possesion": [
+      "Воззвать к прикосновению Геи",
+      "Call Gaia's Touch"
+    ],
+    "umbra_commune_eshtarra": [
+      "Поговорить с Эштаррой",
+      "Commune with Eshtarra"
+    ],
+    "umbra_eternal_grace_of_eshtarras": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_sokhta": [
+      "Поговорить с Сохтой",
+      "Commune with Sokhta"
+    ],
+    "umbra_shining_klaive_of_sokhta": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_katanka_sonnak": [
+      "Поговорить с Катанка-Соннак",
+      "Commune with Katanka-Sonnak"
+    ],
+    "umbra_radiant_blade_of_katanka_sonnak": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_mitanu": [
+      "Поговорить с Митану",
+      "Commune with Mitanu"
+    ],
+    "umbra_mercurial_mask_of_mitanu": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_hakahe": [
+      "Поговорить с Хакахе",
+      "Commune with Hakahe"
+    ],
+    "umbra_burning_mask_of_hakahe": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_tambiyah": [
+      "Поговорить с Тамбией",
+      "Commune with Tambiyah"
+    ],
+    "umbra_radiant_dress_of_tambiyah": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_nerigal": [
+      "Поговорить с Неригалом",
+      "Commune with Nerigal"
+    ],
+    "umbra_burning_horns_of_nerigal": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_rorg": [
+      "Поговорить с Роргом",
+      "Commune with Rorg"
+    ],
+    "umbra_ruinous_talons_of_rorg": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_zarok": [
+      "Поговорить с Зароком",
+      "Commune with Zarok"
+    ],
+    "umbra_imperious_crown_of_zarok": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_lu_bat": [
+      "Поговорить с Лу-Батом",
+      "Commune with Lu-Bat"
+    ],
+    "umbra_eternal_wings_of_lu_bat": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_ruatma": [
+      "Поговорить с Руатмой",
+      "Commune with Ruatma"
+    ],
+    "umbra_shadowed_stave_of_ruatma": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_shantar": [
+      "Поговорить с Шантаром",
+      "Commune with Shantar"
+    ],
+    "umbra_dancing_loom_of_shantar": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_commune_meros": [
+      "Поговорить с Меросом",
+      "Commune with Meros"
+    ],
+    "umbra_whispering_ankh_of_meros": [
+      "Попросить фетиш Инкарны",
+      "Request Incarna Fetish"
+    ],
+    "umbra_weaver_possesion": [
+      "Призвать духа Ткачихи",
+      "Call a Weaver spirit"
+    ],
+    "umbra_wyld_possesion": [
+      "Призвать духа Вильда",
+      "Call a Wyld spirit"
+    ],
+    "umbra_caliburn": [
+      "Вытащить меч",
+      "Take the Sword"
+    ]
+  },
+  "rewards": {
+    "grand_hall_expedition": [
+      "Умбральный исследователь",
+      "Umbral Explorer"
+    ],
+    "search_invention_unlock": [
+      "Основа изобретения",
+      "Base of Invention"
+    ],
+    "search_innovation_unlock": [
+      "Основа инноваций",
+      "Base of Innovation"
+    ],
+    "search_invention_up": [
+      "Оплот изобретений",
+      "Stronghold of Invention"
+    ],
+    "search_invention_gold": [
+      "Рынок изобретений",
+      "Market of Invention"
+    ],
+    "search_innovation_up": [
+      "Оплот инноваций",
+      "Stronghold of Innovation"
+    ],
+    "epiphamies_expedition": [
+      "Крепость глупости человечества",
+      "The Fortress to Mankind's Folly"
+    ],
+    "elemental_court_armor_expedition": [
+      "Доспех стихий",
+      "The Elemental Armor"
+    ],
+    "elemental_court_armor_expedition2": [
+      "Доспех стихий",
+      "The Elemental Armor"
+    ],
+    "elemental_court_armor_expedition3": [
+      "Доспех стихий",
+      "The Elemental Armor"
+    ],
+    "elemental_court_armor_expedition4": [
+      "Доспех стихий",
+      "The Elemental Armor"
+    ],
+    "muse_expedition": [
+      "Двор муз",
+      "Court of the Muses"
+    ],
+    "paleontologist": [
+      "Изучение окаменелостей",
+      "Study Fossils"
+    ],
+    "whistimmu_ailerons": [
+      "Айлерон",
+      "Aileron"
+    ],
+    "whistimmu_cerements": [
+      "Церемент",
+      "Cerement"
+    ],
+    "whistimmu_kraken": [
+      "Кракен",
+      "Kraken"
+    ],
+    "whistimmu_mourners": [
+      "Плакальщик",
+      "Mourner"
+    ],
+    "whistimmu_shroudrippers": [
+      "Терзатель Савана",
+      "Shroudripper"
+    ],
+    "whistimmu_tindelhounds": [
+      "Тиндельская гончая",
+      "Tindelhound"
+    ],
+    "flying_dutchman": [
+      "Летучий голландец",
+      "Flying Dutchman"
+    ],
+    "plasmics": [
+      "Связанные плазмоиды",
+      "Bound Plasmics"
+    ],
+    "hire_artificer_unlock": [
+      "Предложение мастеровых",
+      "Artificer Offer"
+    ],
+    "hire_masquer_unlock": [
+      "Предложение масочников",
+      "Masquer Offer"
+    ],
+    "siklos": [
+      "Сиклос",
+      "Siklos"
+    ],
+    "onyx_tower_unlock": [
+      "Ониксовая башня",
+      "Onyx Tower"
+    ],
+    "doomslayer": [
+      "Становление палачом Рока",
+      "Become Doomslayer"
+    ],
+    "gaia_possesion_chance": [
+      "Одержимость Геи",
+      "Gaian Possession"
+    ],
+    "eshtarra_gift": [
+      "Дар Эштарры",
+      "Eshtarra Gift"
+    ],
+    "sokhta_gift": [
+      "Дар Сохты",
+      "Sokhta Gift"
+    ],
+    "katanka_sonnak_gift": [
+      "Дар Катанка-Соннак",
+      "Katanka-Sonnak Gift"
+    ],
+    "mitanu_gift": [
+      "Дар Митану",
+      "Mitanu Gift"
+    ],
+    "hakahe_gift": [
+      "Дар Хакахе",
+      "Hakahe Gift"
+    ],
+    "tambiyah_gift": [
+      "Дар Тамбии",
+      "Tambiyah Gift"
+    ],
+    "nerigal_gift": [
+      "Дар Неригала",
+      "Nerigal Gift"
+    ],
+    "rorg_gift": [
+      "Дар Рорга",
+      "Rorg Gift"
+    ],
+    "zarok_gift": [
+      "Дар Зарока",
+      "Zarok Gift"
+    ],
+    "lu_bat_gift": [
+      "Дар Лу-Бат",
+      "Lu-Bat Gift"
+    ],
+    "ruatma_gift": [
+      "Дар Руатмы",
+      "Ruatma Gift"
+    ],
+    "shantar_gift": [
+      "Дар Шантара",
+      "Shantar Gift"
+    ],
+    "meros_gift": [
+      "Дар Мероса",
+      "Meros Gift"
+    ],
+    "weaver_possesion_chance": [
+      "Дух Ткачихи",
+      "Weaver spirit"
+    ],
+    "wyld_possesion_chance": [
+      "Дух Вильда",
+      "Wyld spirit"
+    ],
+    "pet_amoeba": [
+      "Потерянная амёба",
+      "Lost Amoeba"
+    ],
+    "temple_obscura": [
+      "Храм Обскура",
+      "The Temple Obscura"
+    ],
+    "maeljingifts_xp": [
+      "Благосклонность маэлджина",
+      "Maeljin Favor"
+    ],
+    "bane_maa": [
+      "Солдаты-бэйны",
+      "Bane Soldiers"
+    ],
+    "wyrm_fetish": [
+      "Фетиш Вирма",
+      "Wyrm Fetish"
+    ],
+    "elemental_bane": [
+      "Элементальные бэйны",
+      "Elemental Bane"
+    ],
+    "prelude_to_apocalypse": [
+      "Инкарна-мэлджин",
+      "Maeljin Incarna"
+    ],
+    "heaven_expedition": [
+      "Лестница в небеса",
+      "Stairway to Heaven"
+    ],
+    "dnt_giants": [
+      "Найм великанов",
+      "Recruit Giants"
+    ],
+    "caliburn_unlock": [
+      "Калибурн",
+      "Caliburn"
+    ],
+    "investments_of_soul": [
+      "Вложение душ",
+      "Investments of Soul"
+    ]
+  },
+  "perks": {
+    "astral_reaches": [
+      [
+        "Психическая защита",
+        "Psychic Projection"
+      ],
+      [
+        "Открытие нефритового портала",
+        "Unlock the Jade Portal"
+      ],
+      [
+        "Разделение Ба",
+        "Separate Ba"
+      ],
+      [
+        "Видение земли духов",
+        "See the Lands of the Spirits"
+      ],
+      [
+        "Астральная проекция 1",
+        "Astral Projection 1"
+      ],
+      [
+        "Шагая сквозь",
+        "Step Between"
+      ],
+      [
+        "Шаг за завесу",
+        "Step Beyond the Veil"
+      ],
+      [
+        "Мантия живой молитвы",
+        "Mantle of Living Prayer"
+      ],
+      [
+        "Блуждание между мирами",
+        "Walking Between Worlds"
+      ],
+      [
+        "Странствие в духовное царство",
+        "Journey to the Spirit Realm"
+      ]
+    ],
+    "deep_umbra": [
+      [
+        "Психическая защита",
+        "Psychic Projection"
+      ],
+      [
+        "Открытие нефритового портала",
+        "Unlock the Jade Portal"
+      ],
+      [
+        "Разделение Ба",
+        "Separate Ba"
+      ],
+      [
+        "Видение земли духов",
+        "See the Lands of the Spirits"
+      ],
+      [
+        "Астральная проекция 1",
+        "Astral Projection 1"
+      ],
+      [
+        "Эфемера: 5",
+        "5 Ephemera"
+      ],
+      [
+        "Шагая сквозь",
+        "Step Between"
+      ],
+      [
+        "Шаг за завесу",
+        "Step Beyond the Veil"
+      ],
+      [
+        "Мантия живой молитвы",
+        "Mantle of Living Prayer"
+      ],
+      [
+        "Блуждание между мирами",
+        "Walking Between Worlds"
+      ],
+      [
+        "Странствие в духовное царство",
+        "Journey to the Spirit Realm"
+      ]
+    ],
+    "dreaming": [
+      [
+        "Посещение страны фей",
+        "Visit Faerieland"
+      ],
+      [
+        "Открытие нефритового портала",
+        "Unlock the Jade Portal"
+      ],
+      [
+        "Разделение Ба",
+        "Separate Ba"
+      ],
+      [
+        "Видение земли духов",
+        "See the Lands of the Spirits"
+      ],
+      [
+        "Астральная проекция 2",
+        "Astral Projection 2"
+      ],
+      [
+        "Онейромантия: 5",
+        "5 Oneiromancy"
+      ],
+      [
+        "Шагая сквозь",
+        "Step Between"
+      ],
+      [
+        "Шаг за завесу",
+        "Step Beyond the Veil"
+      ],
+      [
+        "Мантия живой молитвы",
+        "Mantle of Living Prayer"
+      ],
+      [
+        "Странствие в духовное царство",
+        "Journey to the Spirit Realm"
+      ]
+    ],
+    "spirit_wilds": [
+      [
+        "Духовный зверь",
+        "The Spirit Beast"
+      ],
+      [
+        "Открытие нефритового портала",
+        "Unlock the Jade Portal"
+      ],
+      [
+        "Разделение Ба",
+        "Separate Ba"
+      ],
+      [
+        "Видение земли духов",
+        "See the Lands of the Spirits"
+      ],
+      [
+        "Эфемера: 5",
+        "5 Ephemera"
+      ],
+      [
+        "Умбральный переход",
+        "Umbral Passage"
+      ],
+      [
+        "Шаг в сторону",
+        "Step Sideways"
+      ],
+      [
+        "Шаг в сторону",
+        "Step Sideways"
+      ],
+      [
+        "Шаг в сторону",
+        "Step Sideways"
+      ],
+      [
+        "Астральная проекция 2",
+        "Astral Projection 2"
+      ],
+      [
+        "Шагая сквозь",
+        "Step Between"
+      ],
+      [
+        "Шаг за завесу",
+        "Step Beyond the Veil"
+      ],
+      [
+        "Бег с волками",
+        "Running with the Wolves"
+      ],
+      [
+        "Блуждание между мирами",
+        "Walking Between Worlds"
+      ],
+      [
+        "Разделение стены",
+        "Part the Wall"
+      ],
+      [
+        "Странствие в духовное царство",
+        "Journey to the Spirit Realm"
+      ]
+    ],
+    "underworld": [
+      [
+        "Ex Nihilo",
+        "Ex Nihilo"
+      ],
+      [
+        "Саван Забвения",
+        "Shroud of Oblivion"
+      ],
+      [
+        "Шагая по дороге теней",
+        "Walk the Road of Shadows"
+      ],
+      [
+        "Прогулка с Аидом",
+        "Walk with Hades"
+      ],
+      [
+        "Открытие нефритового портала",
+        "Unlock the Jade Portal"
+      ],
+      [
+        "Разделение Ка",
+        "Separate Ka"
+      ],
+      [
+        "Проекция малого духа",
+        "Lesser Spirit Projection"
+      ],
+      [
+        "Астральная проекция 3",
+        "Astral Projection 3"
+      ],
+      [
+        "Шагая сквозь",
+        "Step Between"
+      ],
+      [
+        "Шаг за завесу",
+        "Step Beyond the Veil"
+      ],
+      [
+        "Маска призрака",
+        "Ghost Mask"
+      ],
+      [
+        "Ступая по костяной дороге",
+        "Walking the Bone Road"
+      ],
+      [
+        "Странствие в духовное царство",
+        "Journey to the Spirit Realm"
+      ]
+    ]
+  }
+}

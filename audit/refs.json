@@ -1,0 +1,3148 @@
+{
+  "earth": {
+    "start": 67,
+    "targets": {
+      "shadowlands": 68,
+      "spirit_wilds": 69,
+      "astral_plane": 70,
+      "chimare": 71,
+      "digital_web": 74,
+      "court_of_eshtarra": 78,
+      "shard_realm_of_prime": 82,
+      "near_dreaming": 86,
+      "hollow_worlds": 97,
+      "demesne": 101,
+      "calumn": 103
+    },
+    "actions": [
+      "umbra_place_periphery",
+      "umbra_place_glen",
+      "umbra_place_blight",
+      "umbra_place_broken_lands",
+      "umbra_place_hellhole",
+      "umbra_place_broken_mirror",
+      "umbra_place_earth",
+      "umbra_manipulate_the_gauntlet",
+      "umbra_manipulate_the_shroud"
+    ],
+    "finds": [],
+    "tags": [],
+    "region": "penumbra"
+  },
+  "astral_plane": {
+    "start": 106,
+    "targets": {
+      "earth": 107,
+      "spirit_wilds": 108,
+      "vulgate": 109,
+      "the_homeland_of_the_stargazers": 110
+    },
+    "actions": [
+      "umbra_learning_train_start"
+    ],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "astral_reaches"
+  },
+  "vulgate": {
+    "start": 113,
+    "targets": {
+      "astral_plane": 114,
+      "spires": 115,
+      "grand_hall": 116
+    },
+    "actions": [
+      "umbra_diplomacy_train_start"
+    ],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "astral_reaches"
+  },
+  "grand_hall": {
+    "start": 119,
+    "targets": {
+      "vulgate": 120
+    },
+    "actions": [],
+    "finds": [
+      "grand_hall_expedition"
+    ],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "astral_reaches"
+  },
+  "spires": {
+    "start": 123,
+    "targets": {
+      "vulgate": 124,
+      "epiphamy": 125,
+      "elemental_courts": 126,
+      "the_court_of_the_muses": 127,
+      "inventium": 128
+    },
+    "actions": [
+      "umbra_intrigue_train_start"
+    ],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "astral_reaches"
+  },
+  "inventium": {
+    "start": 132,
+    "targets": {
+      "spires": 133
+    },
+    "actions": [
+      "umbra_search_invention_start",
+      "umbra_search_innovation_start"
+    ],
+    "finds": [
+      "search_invention_unlock",
+      "search_innovation_unlock",
+      "search_invention_up",
+      "search_invention_gold",
+      "search_innovation_up"
+    ],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "astral_reaches"
+  },
+  "epiphamy": {
+    "start": 136,
+    "targets": {
+      "shadowlands": 137,
+      "spires": 138,
+      "heaven": 139,
+      "city_of_brass": 140
+    },
+    "actions": [
+      "umbra_stewardship_train_start"
+    ],
+    "finds": [
+      "epiphamies_expedition"
+    ],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "astral_reaches"
+  },
+  "city_of_brass": {
+    "start": 143,
+    "targets": {
+      "epiphamy": 144
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "astral_reaches"
+  },
+  "elemental_courts": {
+    "start": 147,
+    "targets": {
+      "spires": 148
+    },
+    "actions": [],
+    "finds": [
+      "elemental_court_armor_expedition",
+      "elemental_court_armor_expedition2",
+      "elemental_court_armor_expedition3",
+      "elemental_court_armor_expedition4"
+    ],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "astral_reaches"
+  },
+  "the_court_of_the_muses": {
+    "start": 151,
+    "targets": {
+      "spires": 152
+    },
+    "actions": [],
+    "finds": [
+      "muse_expedition"
+    ],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "astral_reaches"
+  },
+  "spirit_wilds": {
+    "start": 155,
+    "targets": {
+      "earth": 156,
+      "astral_plane": 157,
+      "shadowlands": 158,
+      "aetherial_realm": 159,
+      "atrocity_realm": 160,
+      "battleground": 161,
+      "erebus": 162,
+      "flux_realm": 163,
+      "hy_brasil": 164,
+      "legendary_realm": 165,
+      "pangaea": 166,
+      "summer_country": 167,
+      "wolfhome": 246,
+      "xi_wang_chin": 169,
+      "heavenly_flower_garden": 170,
+      "umi": 171,
+      "cyberrealm": 175,
+      "mountains_of_heaven": 179,
+      "tiger_lands": 180,
+      "scar": 184,
+      "the_homeland_of_the_black_furies": 188,
+      "the_homeland_of_the_bone_gnawers": 192,
+      "the_homeland_of_the_children_of_gaia": 196,
+      "the_homeland_of_the_fianna": 200,
+      "the_homeland_of_the_get_of_fenris": 204,
+      "the_homeland_of_the_glass_walkers": 208,
+      "the_homeland_of_the_red_talons": 212,
+      "the_homeland_of_the_shadow_lords": 216,
+      "the_homeland_of_the_stargazers": 220,
+      "the_homeland_of_the_silver_fangs": 234,
+      "the_homeland_of_the_uktena": 228,
+      "the_homeland_of_the_wendigo": 229,
+      "the_homeland_of_the_croatan": 230,
+      "the_former_homeland_of_the_white_howlers": 238,
+      "the_homeland_of_the_silent_striders": 242,
+      "the_homeland_of_the_corax": 250,
+      "the_homeland_of_the_nuwisha": 254,
+      "the_homeland_of_the_bunyip": 258
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "calumn": {
+    "start": 262,
+    "targets": {
+      "astral_plane": 263,
+      "spirit_wilds": 264,
+      "shadowlands": 265,
+      "central_duchy": 266,
+      "atrocity_realm": 267,
+      "scar": 270
+    },
+    "actions": [
+      "umbra_bow_to_wyrm"
+    ],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_eventful_umbra_location",
+      "in_wyrm_trap_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "heavenly_flower_garden": {
+    "start": 274,
+    "targets": {
+      "spirit_wilds": 275
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "xi_wang_chin": {
+    "start": 278,
+    "targets": {
+      "spirit_wilds": 279
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "atrocity_realm": {
+    "start": 282,
+    "targets": {
+      "spirit_wilds": 283,
+      "calumn": 284
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "battleground": {
+    "start": 287,
+    "targets": {
+      "spirit_wilds": 288
+    },
+    "actions": [
+      "umbra_martial_train_start",
+      "umbra_gain_commander_trait"
+    ],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "cyberrealm": {
+    "start": 291,
+    "targets": {
+      "spirit_wilds": 292,
+      "digital_web": 295,
+      "the_homeland_of_the_bone_gnawers": 297,
+      "the_homeland_of_the_glass_walkers": 298
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "erebus": {
+    "start": 301,
+    "targets": {
+      "spirit_wilds": 302,
+      "the_former_homeland_of_the_white_howlers": 303
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "flux_realm": {
+    "start": 306,
+    "targets": {
+      "spirit_wilds": 307
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "hy_brasil": {
+    "start": 310,
+    "targets": {
+      "spirit_wilds": 311,
+      "the_homeland_of_the_fianna": 312,
+      "the_former_homeland_of_the_white_howlers": 313,
+      "arcadia": 316
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "legendary_realm": {
+    "start": 320,
+    "targets": {
+      "spirit_wilds": 321,
+      "the_homeland_of_the_wendigo": 322
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "mountains_of_heaven": {
+    "start": 325,
+    "targets": {
+      "spirit_wilds": 326
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "pangaea": {
+    "start": 329,
+    "targets": {
+      "spirit_wilds": 330,
+      "the_homeland_of_the_wendigo": 331,
+      "the_former_homeland_of_the_white_howlers": 332
+    },
+    "actions": [],
+    "finds": [
+      "paleontologist"
+    ],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "scar": {
+    "start": 335,
+    "targets": {
+      "spirit_wilds": 336,
+      "central_duchy": 337
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "summer_country": {
+    "start": 340,
+    "targets": {
+      "spirit_wilds": 341
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "tiger_lands": {
+    "start": 344,
+    "targets": {
+      "spirit_wilds": 345
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "umi": {
+    "start": 348,
+    "targets": {
+      "spirit_wilds": 349
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "wolfhome": {
+    "start": 352,
+    "targets": {
+      "spirit_wilds": 353
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_black_furies": {
+    "start": 356,
+    "targets": {
+      "spirit_wilds": 357
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_bone_gnawers": {
+    "start": 360,
+    "targets": {
+      "spirit_wilds": 361,
+      "cyberrealm": 364,
+      "the_homeland_of_the_glass_walkers": 366
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_children_of_gaia": {
+    "start": 369,
+    "targets": {
+      "spirit_wilds": 370
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_fianna": {
+    "start": 373,
+    "targets": {
+      "spirit_wilds": 374,
+      "hy_brasil": 386
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_get_of_fenris": {
+    "start": 390,
+    "targets": {
+      "spirit_wilds": 391
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_glass_walkers": {
+    "start": 394,
+    "targets": {
+      "spirit_wilds": 395,
+      "cyberrealm": 398,
+      "the_homeland_of_the_bone_gnawers": 400
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_red_talons": {
+    "start": 403,
+    "targets": {
+      "spirit_wilds": 404
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_shadow_lords": {
+    "start": 407,
+    "targets": {
+      "spirit_wilds": 408
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_stargazers": {
+    "start": 411,
+    "targets": {
+      "spirit_wilds": 412,
+      "astral_plane": 413,
+      "near_dreaming": 414
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_silver_fangs": {
+    "start": 417,
+    "targets": {
+      "spirit_wilds": 418
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_uktena": {
+    "start": 421,
+    "targets": {
+      "spirit_wilds": 422,
+      "the_homeland_of_the_wendigo": 423,
+      "galunlati": 424,
+      "abyss": 425
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "galunlati": {
+    "start": 428,
+    "targets": {
+      "the_homeland_of_the_uktena": 429
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_wendigo": {
+    "start": 432,
+    "targets": {
+      "spirit_wilds": 433,
+      "weaver_reaches": 434,
+      "wyld_reaches": 435,
+      "wyrm_reaches": 436,
+      "pangaea": 437,
+      "legendary_realm": 438,
+      "the_homeland_of_the_uktena": 439,
+      "the_homeland_of_the_croatan": 440
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "the_former_homeland_of_the_white_howlers": {
+    "start": 443,
+    "targets": {
+      "spirit_wilds": 444,
+      "pangaea": 445,
+      "hy_brasil": 457,
+      "aetherial_realm": 459,
+      "black_spiral_labyrinth": 460,
+      "erebus": 461
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_bunyip": {
+    "start": 464,
+    "targets": {
+      "spirit_wilds": 465,
+      "dreamtime": 466
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_croatan": {
+    "start": 469,
+    "targets": {
+      "the_homeland_of_the_wendigo": 470,
+      "spirit_wilds": 471
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_silent_striders": {
+    "start": 474,
+    "targets": {
+      "spirit_wilds": 475
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_corax": {
+    "start": 478,
+    "targets": {
+      "spirit_wilds": 479,
+      "astral_plane": 480,
+      "shadowlands": 481
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "the_homeland_of_the_nuwisha": {
+    "start": 484,
+    "targets": {
+      "spirit_wilds": 485
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "spirit_wilds"
+  },
+  "shadowlands": {
+    "start": 488,
+    "targets": {
+      "earth": 489,
+      "spirit_wilds": 490,
+      "epiphamy": 491,
+      "sea_of_shadow": 494,
+      "tempest": 498,
+      "stormwall": 501,
+      "river_of_death": 503,
+      "dark_kingdom_of_sand": 507,
+      "dark_kingdom_of_iron": 1641,
+      "dark_kingdom_of_ivory": 1645,
+      "dark_kingdom_of_jade": 1656,
+      "swar": 1660,
+      "night_markets": 1664,
+      "mantaqat_khayal": 1675,
+      "dark_kingdom_of_clay": 1678,
+      "dark_kingdom_of_obsidian": 1679
+    },
+    "actions": [
+      "umbra_place_shadowlands",
+      "umbra_place_dark_kingdom",
+      "umbra_recruit_wraith"
+    ],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "tempest": {
+    "start": 511,
+    "targets": {
+      "shadowlands": 512,
+      "sunless_sea": 513,
+      "dis": 514,
+      "islands_of_flint": 515,
+      "mirrorlands": 516,
+      "neter_khertet": 517,
+      "pod_realm_labyrinth": 518,
+      "abyss": 519
+    },
+    "actions": [
+      "umbra_collect_artifact_pieces_start"
+    ],
+    "finds": [
+      "whistimmu_ailerons",
+      "whistimmu_cerements",
+      "whistimmu_kraken",
+      "whistimmu_mourners",
+      "whistimmu_shroudrippers",
+      "whistimmu_tindelhounds",
+      "flying_dutchman",
+      "plasmics"
+    ],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_tempest_trap_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "sea_of_shadow": {
+    "start": 522,
+    "targets": {
+      "shadowlands": 523,
+      "sunless_sea": 524,
+      "dis": 525,
+      "islands_of_flint": 526,
+      "mirrorlands": 527,
+      "neter_khertet": 528,
+      "pod_realm_labyrinth": 529,
+      "abyss": 530
+    },
+    "actions": [
+      "umbra_collect_artifact_pieces_start"
+    ],
+    "finds": [
+      "whistimmu_ailerons",
+      "whistimmu_cerements",
+      "whistimmu_kraken",
+      "whistimmu_mourners",
+      "whistimmu_shroudrippers",
+      "whistimmu_tindelhounds",
+      "plasmics"
+    ],
+    "tags": [],
+    "region": "underworld"
+  },
+  "stormwall": {
+    "start": 533,
+    "targets": {
+      "shadowlands": 534,
+      "sunless_sea": 535,
+      "dis": 536,
+      "islands_of_flint": 537,
+      "mirrorlands": 538,
+      "neter_khertet": 539,
+      "pod_realm_labyrinth": 540,
+      "abyss": 541
+    },
+    "actions": [
+      "umbra_collect_artifact_pieces_start"
+    ],
+    "finds": [
+      "whistimmu_ailerons",
+      "whistimmu_cerements",
+      "whistimmu_kraken",
+      "whistimmu_mourners",
+      "whistimmu_shroudrippers",
+      "whistimmu_tindelhounds",
+      "flying_dutchman",
+      "plasmics"
+    ],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_tempest_trap_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "mirrorlands": {
+    "start": 544,
+    "targets": {
+      "sea_of_shadow": 547,
+      "tempest": 551,
+      "stormwall": 554,
+      "island_below_the_sea": 556
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "island_below_the_sea": {
+    "start": 559,
+    "targets": {
+      "mirrorlands": 560,
+      "abyss": 561,
+      "oblivion": 562
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "dis": {
+    "start": 565,
+    "targets": {
+      "sea_of_shadow": 568,
+      "tempest": 572,
+      "stormwall": 575,
+      "pod_realm_labyrinth": 577
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "swar": {
+    "start": 580,
+    "targets": {
+      "river_of_death": 581,
+      "shadowlands": 582
+    },
+    "actions": [
+      "umbra_hire_artificer"
+    ],
+    "finds": [
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom"
+    ],
+    "region": "underworld"
+  },
+  "night_markets": {
+    "start": 585,
+    "targets": {
+      "river_of_death": 586,
+      "shadowlands": 587
+    },
+    "actions": [
+      "umbra_hire_artificer"
+    ],
+    "finds": [
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom"
+    ],
+    "region": "underworld"
+  },
+  "mantaqat_khayal": {
+    "start": 590,
+    "targets": {
+      "river_of_death": 591,
+      "shadowlands": 592
+    },
+    "actions": [
+      "umbra_hire_artificer"
+    ],
+    "finds": [
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom"
+    ],
+    "region": "underworld"
+  },
+  "islands_of_flint": {
+    "start": 595,
+    "targets": {
+      "sea_of_shadow": 598,
+      "tempest": 602,
+      "stormwall": 605
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "river_of_death": {
+    "start": 609,
+    "targets": {
+      "shadowlands": 610,
+      "isle_of_sorrows": 611,
+      "dark_kingdom_of_iron": 612,
+      "dark_kingdom_of_clay": 613,
+      "dark_kingdom_of_ivory": 614,
+      "dark_kingdom_of_jade": 615,
+      "dark_kingdom_of_obsidian": 616,
+      "dark_kingdom_of_sand": 617,
+      "swar": 618,
+      "night_markets": 619,
+      "mantaqat_khayal": 620,
+      "isle_of_eurydice": 621
+    },
+    "actions": [],
+    "finds": [
+      "flying_dutchman"
+    ],
+    "tags": [],
+    "region": "underworld"
+  },
+  "sunless_sea": {
+    "start": 624,
+    "targets": {
+      "sea_of_shadow": 627,
+      "tempest": 631,
+      "stormwall": 634,
+      "far_shore": 636,
+      "weeping_bay": 637
+    },
+    "actions": [],
+    "finds": [
+      "flying_dutchman"
+    ],
+    "tags": [],
+    "region": "underworld"
+  },
+  "far_shore": {
+    "start": 640,
+    "targets": {
+      "sunless_sea": 641
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "weeping_bay": {
+    "start": 644,
+    "targets": {
+      "sunless_sea": 645,
+      "sea_of_souls": 646
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "sea_of_souls": {
+    "start": 649,
+    "targets": {
+      "weeping_bay": 650,
+      "isle_of_sorrows": 651
+    },
+    "actions": [],
+    "finds": [
+      "flying_dutchman"
+    ],
+    "tags": [],
+    "region": "underworld"
+  },
+  "isle_of_sorrows": {
+    "start": 654,
+    "targets": {
+      "sea_of_souls": 655,
+      "river_of_death": 656,
+      "dark_kingdom_of_iron": 657,
+      "dark_kingdom_of_wire": 660
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "dark_kingdom_of_iron": {
+    "start": 664,
+    "targets": {
+      "river_of_death": 665,
+      "isle_of_sorrows": 666
+    },
+    "actions": [
+      "umbra_commune_charon",
+      "umbra_hire_artificer",
+      "umbra_place_onyx_tower",
+      "umbra_place_veinous_stair",
+      "umbra_place_seat"
+    ],
+    "finds": [
+      "siklos",
+      "onyx_tower_unlock",
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom",
+      "has_umbra_ruler"
+    ],
+    "region": "underworld"
+  },
+  "isle_of_eurydice": {
+    "start": 669,
+    "targets": {
+      "river_of_death": 670
+    },
+    "actions": [
+      "umbra_place_seat_of_fate"
+    ],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "neter_khertet": {
+    "start": 673,
+    "targets": {
+      "dark_kingdom_of_iron": 674,
+      "dark_kingdom_of_sand": 675
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "first_city": {
+    "start": 678,
+    "targets": {
+      "earth": 679,
+      "shadowlands": 680
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "dark_kingdom_of_wire": {
+    "start": 683,
+    "targets": {
+      "isle_of_sorrows": 684
+    },
+    "actions": [
+      "umbra_hire_artificer"
+    ],
+    "finds": [
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom"
+    ],
+    "region": "underworld"
+  },
+  "dark_kingdom_of_clay": {
+    "start": 687,
+    "targets": {
+      "river_of_death": 688
+    },
+    "actions": [
+      "umbra_hire_artificer"
+    ],
+    "finds": [
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom"
+    ],
+    "region": "underworld"
+  },
+  "dark_kingdom_of_ivory": {
+    "start": 691,
+    "targets": {
+      "river_of_death": 692,
+      "shadowlands": 693
+    },
+    "actions": [
+      "umbra_hire_artificer"
+    ],
+    "finds": [
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom"
+    ],
+    "region": "underworld"
+  },
+  "dark_kingdom_of_obsidian": {
+    "start": 696,
+    "targets": {
+      "river_of_death": 697
+    },
+    "actions": [
+      "umbra_hire_artificer"
+    ],
+    "finds": [
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom"
+    ],
+    "region": "underworld"
+  },
+  "dark_kingdom_of_jade": {
+    "start": 700,
+    "targets": {
+      "river_of_death": 701,
+      "feng_tu": 702,
+      "shadowlands": 703
+    },
+    "actions": [
+      "umbra_commune_yuhuang",
+      "umbra_hire_artificer",
+      "umbra_place_jade_palace"
+    ],
+    "finds": [
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom",
+      "has_umbra_ruler"
+    ],
+    "region": "underworld"
+  },
+  "feng_tu": {
+    "start": 706,
+    "targets": {
+      "dark_kingdom_of_jade": 707
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "dark_kingdom_of_sand": {
+    "start": 710,
+    "targets": {
+      "river_of_death": 711,
+      "fields_of_aaru": 712,
+      "neter_khertet": 713
+    },
+    "actions": [
+      "umbra_hire_artificer"
+    ],
+    "finds": [
+      "hire_artificer_unlock",
+      "hire_masquer_unlock"
+    ],
+    "tags": [
+      "in_dark_kingdom",
+      "in_eventful_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "fields_of_aaru": {
+    "start": 716,
+    "targets": {
+      "dark_kingdom_of_sand": 717
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "underworld"
+  },
+  "pod_realm_labyrinth": {
+    "start": 720,
+    "targets": {
+      "sea_of_shadow": 723,
+      "tempest": 727,
+      "stormwall": 730,
+      "well_of_the_void": 732,
+      "dis": 733
+    },
+    "actions": [
+      "umbra_bow_to_wyrm"
+    ],
+    "finds": [
+      "doomslayer"
+    ],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_oblivion_trap_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "well_of_the_void": {
+    "start": 736,
+    "targets": {
+      "pod_realm_labyrinth": 737,
+      "oblivion": 738
+    },
+    "actions": [
+      "umbra_bow_to_wyrm"
+    ],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_oblivion_trap_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "oblivion": {
+    "start": 741,
+    "targets": {},
+    "actions": [
+      "umbra_place_oblivion"
+    ],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "abyss": {
+    "start": 744,
+    "targets": {
+      "sea_of_shadow": 747,
+      "tempest": 751,
+      "stormwall": 754,
+      "island_below_the_sea": 756,
+      "the_homeland_of_the_uktena": 757,
+      "central_duchy": 758
+    },
+    "actions": [
+      "umbra_bow_to_demon"
+    ],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_eventful_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "aetherial_realm": {
+    "start": 761,
+    "targets": {
+      "spirit_wilds": 762,
+      "the_former_homeland_of_the_white_howlers": 763,
+      "court_of_eshtarra": 765,
+      "court_of_sokhta": 766,
+      "court_of_katanka_sonnak": 767,
+      "court_of_mitanu": 768,
+      "court_of_hakahe": 769,
+      "court_of_tambiyah": 770,
+      "court_of_nerigal": 771,
+      "court_of_rorg": 772,
+      "court_of_zarok": 773,
+      "court_of_lu_bat": 774,
+      "court_of_ruatma": 775,
+      "court_of_shantar": 776,
+      "court_of_meros": 777,
+      "first_horizon": 779
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "spirit_wilds"
+  },
+  "first_horizon": {
+    "start": 782,
+    "targets": {
+      "true_horizon": 783,
+      "shade_realm_of_correspondence": 785,
+      "shade_realm_of_life": 786,
+      "shade_realm_of_forces": 787,
+      "shade_realm_of_matter": 788,
+      "shade_realm_of_time": 789,
+      "shade_realm_of_spirit": 790,
+      "shade_realm_of_mind": 791,
+      "shade_realm_of_entropy": 792,
+      "shard_realm_of_prime": 794,
+      "aetherial_realm": 796
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "shard_realm_of_prime": {
+    "start": 799,
+    "targets": {
+      "court_of_eshtarra": 800,
+      "earth": 802,
+      "moon": 803,
+      "first_horizon": 804,
+      "court_of_sokhta": 805,
+      "arcadia": 808
+    },
+    "actions": [
+      "umbra_gaia_possesion"
+    ],
+    "finds": [
+      "gaia_possesion_chance"
+    ],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "moon": {
+    "start": 812,
+    "targets": {
+      "shard_realm_of_prime": 813,
+      "court_of_sokhta": 814,
+      "darkside_moon_base": 817,
+      "victoria_station": 821
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "darkside_moon_base": {
+    "start": 825,
+    "targets": {
+      "moon": 826
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "victoria_station": {
+    "start": 829,
+    "targets": {
+      "moon": 830
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_eshtarra": {
+    "start": 833,
+    "targets": {
+      "earth": 834,
+      "shard_realm_of_prime": 835,
+      "aetherial_realm": 836
+    },
+    "actions": [
+      "umbra_commune_eshtarra",
+      "umbra_eternal_grace_of_eshtarras"
+    ],
+    "finds": [
+      "eshtarra_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "court_of_sokhta": {
+    "start": 839,
+    "targets": {
+      "moon": 840,
+      "shard_realm_of_prime": 841,
+      "aetherial_realm": 842,
+      "weaver_reaches": 843,
+      "wyld_reaches": 844,
+      "wyrm_reaches": 845
+    },
+    "actions": [
+      "umbra_commune_sokhta",
+      "umbra_shining_klaive_of_sokhta"
+    ],
+    "finds": [
+      "sokhta_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "true_horizon": {
+    "start": 848,
+    "targets": {
+      "first_horizon": 849,
+      "far_horizon": 850,
+      "shard_realm_of_infinity": 851,
+      "shard_realm_of_correspondence": 852,
+      "shard_realm_of_life": 853,
+      "shard_realm_of_forces": 854,
+      "autochthonia": 858,
+      "gernsback_continuum": 859,
+      "moreauvia": 860,
+      "horizon": 862,
+      "balador": 863,
+      "midrealm": 864,
+      "red_donjon": 867,
+      "yenosia": 869
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "autochthonia": {
+    "start": 872,
+    "targets": {
+      "true_horizon": 873
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "balador": {
+    "start": 876,
+    "targets": {
+      "true_horizon": 877
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "gernsback_continuum": {
+    "start": 880,
+    "targets": {
+      "true_horizon": 881
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "midrealm": {
+    "start": 884,
+    "targets": {
+      "true_horizon": 885,
+      "null_zone": 886
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "moreauvia": {
+    "start": 889,
+    "targets": {
+      "true_horizon": 890
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "red_donjon": {
+    "start": 893,
+    "targets": {
+      "true_horizon": 894
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "yenosia": {
+    "start": 897,
+    "targets": {
+      "true_horizon": 898,
+      "null_b": 901
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "null_b": {
+    "start": 905,
+    "targets": {
+      "yenosia": 906
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "horizon": {
+    "start": 909,
+    "targets": {
+      "true_horizon": 910,
+      "concordia": 911
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "concordia": {
+    "start": 914,
+    "targets": {
+      "horizon": 917
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "shard_realm_of_infinity": {
+    "start": 921,
+    "targets": {
+      "true_horizon": 922,
+      "sun": 923,
+      "court_of_katanka_sonnak": 924
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "sun": {
+    "start": 927,
+    "targets": {
+      "court_of_katanka_sonnak": 928,
+      "shard_realm_of_infinity": 929
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "court_of_katanka_sonnak": {
+    "start": 932,
+    "targets": {
+      "sun": 933,
+      "shard_realm_of_infinity": 934,
+      "aetherial_realm": 935,
+      "weaver_reaches": 936,
+      "wyld_reaches": 937,
+      "wyrm_reaches": 938
+    },
+    "actions": [
+      "umbra_commune_katanka_sonnak",
+      "umbra_radiant_blade_of_katanka_sonnak"
+    ],
+    "finds": [
+      "katanka_sonnak_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shard_realm_of_correspondence": {
+    "start": 941,
+    "targets": {
+      "true_horizon": 942,
+      "mercury": 943,
+      "court_of_mitanu": 944,
+      "shade_realm_of_correspondence": 945
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "mercury": {
+    "start": 948,
+    "targets": {
+      "court_of_mitanu": 949,
+      "shard_realm_of_correspondence": 950,
+      "mus": 951
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "mus": {
+    "start": 954,
+    "targets": {
+      "mercury": 955,
+      "fors_collegis_mercuris": 958
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "fors_collegis_mercuris": {
+    "start": 962,
+    "targets": {
+      "mus": 963
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_mitanu": {
+    "start": 966,
+    "targets": {
+      "mercury": 967,
+      "shard_realm_of_correspondence": 968,
+      "aetherial_realm": 969
+    },
+    "actions": [
+      "umbra_commune_mitanu",
+      "umbra_mercurial_mask_of_mitanu"
+    ],
+    "finds": [
+      "mitanu_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shade_realm_of_correspondence": {
+    "start": 972,
+    "targets": {
+      "shard_realm_of_correspondence": 973,
+      "first_horizon": 974
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_hakahe": {
+    "start": 977,
+    "targets": {
+      "aetherial_realm": 978
+    },
+    "actions": [
+      "umbra_commune_hakahe",
+      "umbra_burning_mask_of_hakahe"
+    ],
+    "finds": [
+      "hakahe_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shard_realm_of_life": {
+    "start": 981,
+    "targets": {
+      "true_horizon": 982,
+      "venus": 983,
+      "court_of_tambiyah": 984,
+      "shade_realm_of_life": 985,
+      "seasonal_realms": 986
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "venus": {
+    "start": 989,
+    "targets": {
+      "court_of_tambiyah": 990,
+      "shard_realm_of_life": 991
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "seasonal_realms": {
+    "start": 994,
+    "targets": {
+      "shard_realm_of_life": 995
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_tambiyah": {
+    "start": 998,
+    "targets": {
+      "venus": 999,
+      "shard_realm_of_life": 1000,
+      "aetherial_realm": 1001
+    },
+    "actions": [
+      "umbra_commune_tambiyah",
+      "umbra_radiant_dress_of_tambiyah"
+    ],
+    "finds": [
+      "tambiyah_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shade_realm_of_life": {
+    "start": 1004,
+    "targets": {
+      "shard_realm_of_life": 1005,
+      "first_horizon": 1006
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "shard_realm_of_forces": {
+    "start": 1009,
+    "targets": {
+      "true_horizon": 1010,
+      "mars": 1011,
+      "court_of_nerigal": 1012,
+      "shade_realm_of_forces": 1013,
+      "doissetep": 1014
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "mars": {
+    "start": 1017,
+    "targets": {
+      "court_of_nerigal": 1018,
+      "shard_realm_of_forces": 1019
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_nerigal": {
+    "start": 1022,
+    "targets": {
+      "mars": 1023,
+      "shard_realm_of_forces": 1024,
+      "aetherial_realm": 1025
+    },
+    "actions": [
+      "umbra_commune_nerigal",
+      "umbra_burning_horns_of_nerigal"
+    ],
+    "finds": [
+      "nerigal_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shade_realm_of_forces": {
+    "start": 1028,
+    "targets": {
+      "shard_realm_of_forces": 1029,
+      "first_horizon": 1030
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "far_horizon": {
+    "start": 1033,
+    "targets": {
+      "true_horizon": 1034,
+      "deep_umbra": 1035
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_rorg": {
+    "start": 1038,
+    "targets": {
+      "far_horizon": 1039,
+      "aetherial_realm": 1040
+    },
+    "actions": [
+      "umbra_commune_rorg",
+      "umbra_ruinous_talons_of_rorg"
+    ],
+    "finds": [
+      "rorg_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shard_realm_of_matter": {
+    "start": 1043,
+    "targets": {
+      "deep_umbra": 1044,
+      "jupiter": 1045,
+      "court_of_zarok": 1046,
+      "shade_realm_of_matter": 1047
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "jupiter": {
+    "start": 1050,
+    "targets": {
+      "court_of_zarok": 1051,
+      "shard_realm_of_matter": 1052
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_zarok": {
+    "start": 1055,
+    "targets": {
+      "jupiter": 1056,
+      "shard_realm_of_matter": 1057,
+      "aetherial_realm": 1058
+    },
+    "actions": [
+      "umbra_commune_zarok",
+      "umbra_imperious_crown_of_zarok"
+    ],
+    "finds": [
+      "zarok_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shade_realm_of_matter": {
+    "start": 1061,
+    "targets": {
+      "shard_realm_of_matter": 1062,
+      "first_horizon": 1063,
+      "hollow_worlds": 1064
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "shard_realm_of_time": {
+    "start": 1067,
+    "targets": {
+      "deep_umbra": 1068,
+      "saturn": 1069,
+      "court_of_lu_bat": 1070,
+      "shade_realm_of_time": 1071
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "saturn": {
+    "start": 1074,
+    "targets": {
+      "court_of_lu_bat": 1075,
+      "shard_realm_of_time": 1076
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_lu_bat": {
+    "start": 1079,
+    "targets": {
+      "saturn": 1080,
+      "shard_realm_of_time": 1081,
+      "aetherial_realm": 1082
+    },
+    "actions": [
+      "umbra_commune_lu_bat",
+      "umbra_eternal_wings_of_lu_bat"
+    ],
+    "finds": [
+      "lu_bat_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shade_realm_of_time": {
+    "start": 1085,
+    "targets": {
+      "shard_realm_of_time": 1086,
+      "first_horizon": 1087
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "shard_realm_of_spirit": {
+    "start": 1090,
+    "targets": {
+      "deep_umbra": 1091,
+      "uranus": 1092,
+      "court_of_ruatma": 1093,
+      "shade_realm_of_spirit": 1094
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "uranus": {
+    "start": 1097,
+    "targets": {
+      "court_of_ruatma": 1098,
+      "shard_realm_of_spirit": 1099
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_ruatma": {
+    "start": 1102,
+    "targets": {
+      "uranus": 1103,
+      "shard_realm_of_spirit": 1104,
+      "aetherial_realm": 1105
+    },
+    "actions": [
+      "umbra_commune_ruatma",
+      "umbra_shadowed_stave_of_ruatma"
+    ],
+    "finds": [
+      "ruatma_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shade_realm_of_spirit": {
+    "start": 1108,
+    "targets": {
+      "shard_realm_of_spirit": 1109,
+      "first_horizon": 1110
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "shard_realm_of_mind": {
+    "start": 1113,
+    "targets": {
+      "deep_umbra": 1114,
+      "neptune": 1115,
+      "court_of_shantar": 1116,
+      "shade_realm_of_mind": 1117
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "neptune": {
+    "start": 1120,
+    "targets": {
+      "court_of_shantar": 1121,
+      "shard_realm_of_mind": 1122
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_shantar": {
+    "start": 1125,
+    "targets": {
+      "neptune": 1126,
+      "shard_realm_of_mind": 1127,
+      "aetherial_realm": 1128
+    },
+    "actions": [
+      "umbra_commune_shantar",
+      "umbra_dancing_loom_of_shantar"
+    ],
+    "finds": [
+      "shantar_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shade_realm_of_mind": {
+    "start": 1131,
+    "targets": {
+      "shard_realm_of_mind": 1132,
+      "first_horizon": 1133
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "shard_realm_of_entropy": {
+    "start": 1136,
+    "targets": {
+      "deep_umbra": 1137,
+      "pluto": 1138,
+      "court_of_meros": 1139,
+      "shade_realm_of_entropy": 1140
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "pluto": {
+    "start": 1143,
+    "targets": {
+      "court_of_meros": 1144,
+      "shard_realm_of_entropy": 1145,
+      "cerberus": 1146
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "cerberus": {
+    "start": 1149,
+    "targets": {
+      "pluto": 1150
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "court_of_meros": {
+    "start": 1153,
+    "targets": {
+      "pluto": 1154,
+      "shard_realm_of_entropy": 1155,
+      "aetherial_realm": 1156
+    },
+    "actions": [
+      "umbra_commune_meros",
+      "umbra_whispering_ankh_of_meros"
+    ],
+    "finds": [
+      "meros_gift"
+    ],
+    "tags": [
+      "has_umbra_ruler"
+    ],
+    "region": "spirit_wilds"
+  },
+  "shade_realm_of_entropy": {
+    "start": 1159,
+    "targets": {
+      "shard_realm_of_entropy": 1160,
+      "first_horizon": 1161
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "weaver_reaches": {
+    "start": 1164,
+    "targets": {
+      "court_of_katanka_sonnak": 1165,
+      "court_of_sokhta": 1166,
+      "deep_umbra": 1167,
+      "the_homeland_of_the_wendigo": 1168
+    },
+    "actions": [
+      "umbra_weaver_possesion"
+    ],
+    "finds": [
+      "weaver_possesion_chance"
+    ],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_eventful_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "wyld_reaches": {
+    "start": 1171,
+    "targets": {
+      "court_of_katanka_sonnak": 1172,
+      "court_of_sokhta": 1173,
+      "deep_umbra": 1174,
+      "the_homeland_of_the_wendigo": 1175
+    },
+    "actions": [
+      "umbra_wyld_possesion"
+    ],
+    "finds": [
+      "wyld_possesion_chance"
+    ],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_eventful_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "wyrm_reaches": {
+    "start": 1178,
+    "targets": {
+      "court_of_katanka_sonnak": 1179,
+      "court_of_sokhta": 1180,
+      "deep_umbra": 1181,
+      "the_homeland_of_the_wendigo": 1182
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location",
+      "in_eventful_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "deep_umbra": {
+    "start": 1185,
+    "targets": {
+      "far_horizon": 1186,
+      "central_duchy": 1187,
+      "copernicus_research_center": 1190,
+      "heaven": 1192,
+      "qlippoth": 1193,
+      "weaver_reaches": 1195,
+      "wyld_reaches": 1196,
+      "wyrm_reaches": 1197,
+      "shard_realm_of_matter": 1199,
+      "shard_realm_of_time": 1200,
+      "shard_realm_of_spirit": 1201,
+      "shard_realm_of_mind": 1202,
+      "shard_realm_of_entropy": 1203
+    },
+    "actions": [],
+    "finds": [
+      "pet_amoeba"
+    ],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "central_duchy": {
+    "start": 1206,
+    "targets": {
+      "deep_umbra": 1207,
+      "black_spiral_labyrinth": 1208,
+      "abyss": 1209,
+      "calumn": 1210,
+      "maeljin_duchies": 1212,
+      "earth_pit": 1213,
+      "elemental_duchies": 1214
+    },
+    "actions": [
+      "umbra_bow_to_wyrm"
+    ],
+    "finds": [
+      "temple_obscura"
+    ],
+    "tags": [
+      "in_malfeas",
+      "in_dangerous_umbra_location",
+      "in_wyrm_trap_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "maeljin_duchies": {
+    "start": 1217,
+    "targets": {
+      "central_duchy": 1218,
+      "border_duchies": 1219
+    },
+    "actions": [
+      "umbra_bow_to_wyrm"
+    ],
+    "finds": [
+      "maeljingifts_xp"
+    ],
+    "tags": [
+      "in_malfeas",
+      "in_dangerous_umbra_location",
+      "in_wyrm_trap_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "border_duchies": {
+    "start": 1222,
+    "targets": {
+      "maeljin_duchies": 1223
+    },
+    "actions": [
+      "umbra_bow_to_wyrm"
+    ],
+    "finds": [
+      "bane_maa"
+    ],
+    "tags": [
+      "in_malfeas",
+      "in_dangerous_umbra_location",
+      "in_wyrm_trap_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "earth_pit": {
+    "start": 1226,
+    "targets": {
+      "central_duchy": 1227
+    },
+    "actions": [
+      "umbra_bow_to_wyrm"
+    ],
+    "finds": [
+      "wyrm_fetish"
+    ],
+    "tags": [
+      "in_malfeas",
+      "in_dangerous_umbra_location",
+      "in_wyrm_trap_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "elemental_duchies": {
+    "start": 1230,
+    "targets": {
+      "central_duchy": 1231
+    },
+    "actions": [
+      "umbra_bow_to_wyrm"
+    ],
+    "finds": [
+      "elemental_bane"
+    ],
+    "tags": [
+      "in_malfeas",
+      "in_dangerous_umbra_location",
+      "in_wyrm_trap_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "black_spiral_labyrinth": {
+    "start": 1234,
+    "targets": {
+      "central_duchy": 1235,
+      "the_former_homeland_of_the_white_howlers": 1236
+    },
+    "actions": [
+      "umbra_bow_to_wyrm"
+    ],
+    "finds": [
+      "wyrm_fetish",
+      "prelude_to_apocalypse"
+    ],
+    "tags": [
+      "in_malfeas",
+      "in_dangerous_umbra_location",
+      "in_eventful_umbra_location",
+      "in_wyrm_trap_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "copernicus_research_center": {
+    "start": 1239,
+    "targets": {
+      "deep_umbra": 1240
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "heaven": {
+    "start": 1247,
+    "targets": {
+      "epiphamy": 1248,
+      "deep_umbra": 1249
+    },
+    "actions": [],
+    "finds": [
+      "heaven_expedition"
+    ],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "dreamtime": {
+    "start": 1252,
+    "targets": {
+      "earth": 1253,
+      "near_dreaming": 1254,
+      "the_homeland_of_the_bunyip": 1255
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "penumbra"
+  },
+  "chimare": {
+    "start": 1258,
+    "targets": {
+      "earth": 1259,
+      "near_dreaming": 1260
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "demesne": {
+    "start": 1263,
+    "targets": {
+      "earth": 1264,
+      "near_dreaming": 1265
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "near_dreaming": {
+    "start": 1268,
+    "targets": {
+      "dreamtime": 1269,
+      "earth": 1270,
+      "vale_of_mists": 1271,
+      "slumbering_oceans": 1272,
+      "the_homeland_of_the_stargazers": 1273,
+      "blotkeldur": 1274,
+      "wyldweir": 1275,
+      "great_chasm": 1276,
+      "lake_of_sorrows": 1277,
+      "rivers_of_phantasia": 1278,
+      "seas_of_dream": 1279,
+      "dream_burrow": 1280,
+      "madness_realm": 1281,
+      "meridianus": 1282,
+      "spawning_fields": 1283,
+      "maharaurava": 1284
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "far_dreaming": {
+    "start": 1287,
+    "targets": {
+      "vale_of_mists": 1288,
+      "slumbering_oceans": 1289,
+      "kureksarra": 1290,
+      "rubezhal": 1291,
+      "capecia": 1292,
+      "irrgarten": 1293,
+      "arike": 1294,
+      "hieronymus_continuum": 1295,
+      "arawns_forge": 1296,
+      "great_dream_forest": 1297,
+      "splintered_mountains": 1298,
+      "mistweir": 1299,
+      "spawning_fields": 1300
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "deep_dreaming": {
+    "start": 1303,
+    "targets": {
+      "arcadia": 1306,
+      "myrmitown": 1309,
+      "the_tunnels": 1310,
+      "balloon": 1311,
+      "vale_of_mists": 1313,
+      "slumbering_oceans": 1314,
+      "wastelands": 1315,
+      "brobdingnag": 1316,
+      "great_engine": 1317,
+      "fin_bheara": 1318,
+      "mistweir": 1319,
+      "sea_of_silver": 1320
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "arcadia": {
+    "start": 1323,
+    "targets": {
+      "sea_of_silver": 1324,
+      "distant_cities": 1325,
+      "hy_brasil": 1326,
+      "shard_realm_of_prime": 1327
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "kingdom_of_dan": {
+    "start": 1330,
+    "targets": {
+      "sea_of_silver": 1331
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "kureksarra": {
+    "start": 1334,
+    "targets": {
+      "far_dreaming": 1335
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "rubezhal": {
+    "start": 1338,
+    "targets": {
+      "far_dreaming": 1339
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "capecia": {
+    "start": 1342,
+    "targets": {
+      "far_dreaming": 1343
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "irrgarten": {
+    "start": 1346,
+    "targets": {
+      "far_dreaming": 1347
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "arike": {
+    "start": 1350,
+    "targets": {
+      "far_dreaming": 1351,
+      "snail_graveyards": 1352
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "myrmitown": {
+    "start": 1355,
+    "targets": {
+      "deep_dreaming": 1356,
+      "the_tunnels": 1359
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "the_tunnels": {
+    "start": 1363,
+    "targets": {
+      "deep_dreaming": 1364,
+      "myrmitown": 1367
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "balloon": {
+    "start": 1371,
+    "targets": {
+      "deep_dreaming": 1372
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "vale_of_mists": {
+    "start": 1375,
+    "targets": {
+      "near_dreaming": 1376,
+      "far_dreaming": 1377,
+      "mistweir": 1378
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "fields_behind": {
+    "start": 1381,
+    "targets": {
+      "vale_of_mists": 1382,
+      "bullydale_wastes": 1383
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "bullydale_wastes": {
+    "start": 1386,
+    "targets": {
+      "fields_behind": 1387,
+      "low_dukedoms": 1388
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "dreaming"
+  },
+  "low_dukedoms": {
+    "start": 1391,
+    "targets": {
+      "bullydale_wastes": 1392,
+      "splintered_mountains": 1393
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "dreaming"
+  },
+  "blotkeldur": {
+    "start": 1396,
+    "targets": {
+      "near_dreaming": 1397
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "dreaming"
+  },
+  "wastelands": {
+    "start": 1400,
+    "targets": {
+      "deep_dreaming": 1401
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "dreaming"
+  },
+  "hieronymus_continuum": {
+    "start": 1404,
+    "targets": {
+      "far_dreaming": 1405
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "wyldweir": {
+    "start": 1408,
+    "targets": {
+      "near_dreaming": 1409
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "brobdingnag": {
+    "start": 1412,
+    "targets": {
+      "deep_dreaming": 1413
+    },
+    "actions": [],
+    "finds": [
+      "dnt_giants"
+    ],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "arawns_forge": {
+    "start": 1416,
+    "targets": {
+      "far_dreaming": 1417
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "great_dream_forest": {
+    "start": 1420,
+    "targets": {
+      "far_dreaming": 1421,
+      "discordant_woods": 1422,
+      "sea_of_sorrow": 1423,
+      "forest_of_lies": 1424
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "discordant_woods": {
+    "start": 1427,
+    "targets": {
+      "great_dream_forest": 1428
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "great_chasm": {
+    "start": 1431,
+    "targets": {
+      "near_dreaming": 1432
+    },
+    "actions": [
+      "umbra_caliburn"
+    ],
+    "finds": [
+      "caliburn_unlock"
+    ],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "great_engine": {
+    "start": 1435,
+    "targets": {
+      "deep_dreaming": 1436
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "lake_of_sorrows": {
+    "start": 1439,
+    "targets": {
+      "near_dreaming": 1440,
+      "distant_cities": 1441
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "sea_of_sorrow": {
+    "start": 1444,
+    "targets": {
+      "great_dream_forest": 1445
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "rivers_of_phantasia": {
+    "start": 1448,
+    "targets": {
+      "near_dreaming": 1449
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "seas_of_dream": {
+    "start": 1452,
+    "targets": {
+      "near_dreaming": 1453
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "slumbering_oceans": {
+    "start": 1456,
+    "targets": {
+      "near_dreaming": 1457,
+      "far_dreaming": 1458,
+      "deep_dreaming": 1459
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "splintered_mountains": {
+    "start": 1462,
+    "targets": {
+      "far_dreaming": 1463,
+      "middlemarch": 1464,
+      "chakravada": 1465,
+      "low_dukedoms": 1466
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "middlemarch": {
+    "start": 1469,
+    "targets": {
+      "splintered_mountains": 1470
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "chakravada": {
+    "start": 1473,
+    "targets": {
+      "splintered_mountains": 1474
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "goblin_market": {
+    "start": 1477,
+    "targets": {
+      "fin_bheara": 1478
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "distant_cities": {
+    "start": 1481,
+    "targets": {
+      "lake_of_sorrows": 1482,
+      "arcadia": 1485
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "fin_bheara": {
+    "start": 1489,
+    "targets": {
+      "mistweir": 1490,
+      "goblin_market": 1491
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "mistweir": {
+    "start": 1494,
+    "targets": {
+      "far_dreaming": 1495,
+      "deep_dreaming": 1496,
+      "fin_bheara": 1497
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "dream_burrow": {
+    "start": 1500,
+    "targets": {
+      "near_dreaming": 1501
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "madness_realm": {
+    "start": 1504,
+    "targets": {
+      "near_dreaming": 1505
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "dreaming"
+  },
+  "meridianus": {
+    "start": 1508,
+    "targets": {
+      "near_dreaming": 1509
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "dreaming"
+  },
+  "sea_of_silver": {
+    "start": 1512,
+    "targets": {
+      "deep_dreaming": 1513,
+      "arcadia": 1516,
+      "winterweir": 1518,
+      "kingdom_of_dan": 1519
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "snail_graveyards": {
+    "start": 1522,
+    "targets": {
+      "arike": 1523
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "spawning_fields": {
+    "start": 1526,
+    "targets": {
+      "near_dreaming": 1527,
+      "far_dreaming": 1528
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "tenebrous_realm": {
+    "start": 1531,
+    "targets": {
+      "deep_dreaming": 1532
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "dreaming"
+  },
+  "winterweir": {
+    "start": 1535,
+    "targets": {
+      "sea_of_silver": 1536,
+      "forest_of_lies": 1537
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "dreaming"
+  },
+  "forest_of_lies": {
+    "start": 1540,
+    "targets": {
+      "great_dream_forest": 1541
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "maharaurava": {
+    "start": 1544,
+    "targets": {
+      "near_dreaming": 1545
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "dreaming"
+  },
+  "digital_web": {
+    "start": 1548,
+    "targets": {
+      "earth": 1549,
+      "cyberrealm": 1552
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "penumbra"
+  },
+  "hollow_worlds": {
+    "start": 1556,
+    "targets": {
+      "shade_realm_of_matter": 1557
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "penumbra"
+  },
+  "mirror_zone": {
+    "start": 1560,
+    "targets": {
+      "astral_plane": 1561,
+      "spirit_wilds": 1562,
+      "shadowlands": 1563
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "zone"
+  },
+  "null_zone": {
+    "start": 1566,
+    "targets": {
+      "earth": 1567,
+      "midrealm": 1568
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_eventful_umbra_location"
+    ],
+    "region": "zone"
+  },
+  "yomi_wan": {
+    "start": 1571,
+    "targets": {
+      "earth": 1572,
+      "kakuri": 1573,
+      "wicked_city": 1576,
+      "hell_of_burrowing_maggots": 1578,
+      "hell_of_being_skinned_alive": 1579,
+      "hell_of_boiling_oil": 1580,
+      "hell_of_bitter_truth": 1581,
+      "hell_of_spiked_chains": 1584
+    },
+    "actions": [],
+    "finds": [
+      "investments_of_soul"
+    ],
+    "tags": [
+      "in_yomi",
+      "in_dangerous_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "kakuri": {
+    "start": 1588,
+    "targets": {
+      "yomi_wan": 1589
+    },
+    "actions": [],
+    "finds": [
+      "investments_of_soul"
+    ],
+    "tags": [
+      "in_yomi",
+      "in_dangerous_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "wicked_city": {
+    "start": 1592,
+    "targets": {
+      "yomi_wan": 1593,
+      "cyberrealm": 1594
+    },
+    "actions": [],
+    "finds": [
+      "investments_of_soul"
+    ],
+    "tags": [
+      "in_yomi",
+      "in_dangerous_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "hell_of_burrowing_maggots": {
+    "start": 1597,
+    "targets": {
+      "yomi_wan": 1598
+    },
+    "actions": [],
+    "finds": [
+      "investments_of_soul"
+    ],
+    "tags": [
+      "in_yomi",
+      "in_dangerous_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "hell_of_being_skinned_alive": {
+    "start": 1601,
+    "targets": {
+      "yomi_wan": 1602
+    },
+    "actions": [],
+    "finds": [
+      "investments_of_soul"
+    ],
+    "tags": [
+      "in_yomi",
+      "in_dangerous_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "hell_of_boiling_oil": {
+    "start": 1605,
+    "targets": {
+      "yomi_wan": 1606
+    },
+    "actions": [],
+    "finds": [
+      "investments_of_soul"
+    ],
+    "tags": [
+      "in_yomi",
+      "in_dangerous_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "hell_of_bitter_truth": {
+    "start": 1609,
+    "targets": {
+      "yomi_wan": 1610
+    },
+    "actions": [],
+    "finds": [
+      "investments_of_soul"
+    ],
+    "tags": [
+      "in_yomi",
+      "in_dangerous_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "hell_of_spiked_chains": {
+    "start": 1613,
+    "targets": {
+      "yomi_wan": 1614
+    },
+    "actions": [],
+    "finds": [
+      "investments_of_soul"
+    ],
+    "tags": [
+      "in_yomi",
+      "in_dangerous_umbra_location"
+    ],
+    "region": "underworld"
+  },
+  "qlippoth": {
+    "start": 1617,
+    "targets": {
+      "deep_umbra": 1618
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [
+      "in_dangerous_umbra_location"
+    ],
+    "region": "deep_umbra"
+  },
+  "doissetep": {
+    "start": 1621,
+    "targets": {
+      "shard_realm_of_forces": 1622
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  },
+  "hive_realm": {
+    "start": 1625,
+    "targets": {
+      "deep_umbra": 1626
+    },
+    "actions": [],
+    "finds": [],
+    "tags": [],
+    "region": "deep_umbra"
+  }
+}

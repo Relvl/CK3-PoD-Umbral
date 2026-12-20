@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#100f19" />
+    <title>Umbral Atlas · Princes of Darkness</title>
+  </head>
+  <body>
+    <header>
+      <div id="brand">
+        <svg viewBox="-36 -36 72 72" aria-hidden="true">
+          <g fill="none" stroke="currentColor">
+            <circle r="26" />
+            <circle r="30" stroke-dasharray="1 4.236" />
+            <path
+              d="M0 -35 7 -9 32 0 7 9 0 35 -7 9 -32 0 -7 -9Z M-21 -21 0 -12 21 -21 12 0 21 21 0 12 -21 21 -12 0Z"
+            />
+            <path fill="#13111e" d="M-20 0 Q0 -21 20 0 Q0 21 -20 0" />
+            <circle r="7" />
+            <path fill="currentColor" d="M0 -5 2 0 0 5 -2 0Z" />
+          </g>
+        </svg>
+        <div>
+          <small>Princes of Darkness</small>
+          <h1></h1>
+        </div>
+      </div>
+      <div id="searchBox">
+        <span id="lens"></span
+        ><input
+          id="query"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          role="combobox"
+          aria-controls="results"
+          aria-expanded="false"
+          aria-autocomplete="list"
+        /><kbd>/</kbd>
+        <div id="results" role="listbox" hidden></div>
+      </div>
+      <nav id="languages">
+        <button lang="ru">RU</button><button lang="en">EN</button>
+      </nav>
+    </header>
+    <main>
+      <section id="map" tabindex="0">
+        <canvas></canvas
+        ><svg id="sky" xmlns="http://www.w3.org/2000/svg">
+          <defs id="defs"></defs>
+          <g id="plane">
+            <g id="ornament"></g>
+            <g id="web"></g>
+            <g id="stars"></g>
+          </g>
+        </svg>
+        <div id="tip" hidden></div>
+        <div id="tools">
+          <button id="minus">−</button><output id="scale"></output
+          ><button id="plus">+</button><button id="fit"></button>
+        </div>
+        <div id="count"></div>
+      </section>
+      <aside>
+        <div id="panel"></div>
+        <footer></footer>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

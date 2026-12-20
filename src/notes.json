@@ -1,0 +1,786 @@
+{
+  "astral_plane": [
+    "Отражение человеческого сознания. Здесь можно начать обучение учёности.",
+    "A reflection of human consciousness where you can train Learning."
+  ],
+  "vulgate": [
+    "Нижний ярус Астрала, где идеи обретают форму.",
+    "The lower reaches of the Astral Plane, where ideas take form."
+  ],
+  "grand_hall": [
+    "В зале бесчисленных врат можно нанять исследователя Умбры.",
+    "The hall of countless gates offers a chance to hire an Umbral explorer."
+  ],
+  "spires": [
+    "Башни, созданные сосредоточенными мыслями множества людей.",
+    "Towers formed by many minds concentrating on a single idea."
+  ],
+  "inventium": [
+    "Здесь открываются поиски изобретений и инноваций. Сначала найдите соответствующую основу в экспедиции.",
+    "Discover a foundation on an expedition to unlock the corresponding invention or innovation search."
+  ],
+  "epiphamy": [
+    "В крепости можно обменять 2, 3, 5 или 7 пунктов учёности на процветание столицы. За 7 добавляется и ячейка постройки. Можно отказаться.",
+    "At the fortress, trade 2, 3, 5 or 7 Learning for prosperity in your capital. Spending 7 also grants a building slot. You can decline."
+  ],
+  "city_of_brass": [
+    "Город с восемью главными улицами.",
+    "A vast city divided by eight great avenues."
+  ],
+  "elemental_courts": [
+    "Экспедиции позволяют найти доспех стихий, а затем трижды улучшить его. Для каждого этапа нужен предыдущий предмет.",
+    "Find elemental armor and upgrade it in three further expeditions. Each stage requires the previous item."
+  ],
+  "the_court_of_the_muses": [
+    "Обитель муз и место одноимённой уникальной экспедиции.",
+    "Home of the Muses and the site of a unique expedition."
+  ],
+  "spirit_wilds": [
+    "Отсюда открываются племенные земли и ближние миры. Часть направлений зависит от племени и эпохи.",
+    "Explore tribal homelands and Near Realms here. Some discoveries depend on tribe or era."
+  ],
+  "calumn": [
+    "Владение Вирма. Знание об этом мире появляется раньше, чем возможность войти.",
+    "A Wyrm domain. You may learn of it before you qualify to enter."
+  ],
+  "heavenly_flower_garden": [
+    "Сад, где, по преданию, живут боги.",
+    "A garden said to be home to the gods."
+  ],
+  "xi_wang_chin": [
+    "Мир вечного шторма и ревущих вод.",
+    "A realm of eternal storms and roaring waters."
+  ],
+  "atrocity_realm": [
+    "Один из ближних миров, известный магам как Пустошь.",
+    "A Near Realm known to mages as the Wasteland."
+  ],
+  "battleground": [
+    "Мир сражений. Здесь можно обучиться военному делу и получить свойство командира.",
+    "A realm of battles where you can train Martial and gain a commander trait."
+  ],
+  "cyberrealm": [
+    "Один из ближних миров, связанный с Цифровой сетью.",
+    "A Near Realm connected to the Digital Web."
+  ],
+  "erebus": [
+    "Место духовного очищения для гару.",
+    "A place of spiritual purification for Garou."
+  ],
+  "flux_realm": [
+    "Изменчивый мир Ближней Умбры.",
+    "A shifting realm of the Near Umbra."
+  ],
+  "hy_brasil": [
+    "Земля оживших фантастических историй.",
+    "A land where tales of fantasy come to life."
+  ],
+  "legendary_realm": [
+    "Ближний мир легенд гару.",
+    "A Near Realm of Garou legends."
+  ],
+  "mountains_of_heaven": [
+    "Горный мир Ян.",
+    "A mountainous realm of Yang."
+  ],
+  "pangaea": [
+    "Первозданная Земля до появления цивилизации. Здесь можно стать палеонтологом.",
+    "Earth before civilization. Fossils here can earn you the Paleontologist modifier."
+  ],
+  "scar": [
+    "Мрачное отражение промышленной революции.",
+    "A dark reflection of the industrial revolution."
+  ],
+  "summer_country": [
+    "Ближний мир, доступный ками.",
+    "A Near Realm open to Kami."
+  ],
+  "tiger_lands": [
+    "Восточная область мира Ян.",
+    "An eastern realm of Yang."
+  ],
+  "umi": [
+    "Водное владение Срединного царства.",
+    "An aquatic domain of the Middle Kingdom."
+  ],
+  "wolfhome": [
+    "Волчий мир в Ближней Умбре.",
+    "A wolf realm in the Near Umbra."
+  ],
+  "shadowlands": [
+    "Отражение мира живых. Изменения Умбры в 1605 и 1999 годах меняют список соседей.",
+    "A reflection of the living world. Its neighbors change in 1605 and 1999."
+  ],
+  "tempest": [
+    "Вихрь энергии и воспоминаний. Здесь можно собирать фрагменты артефактов.",
+    "A maelstrom of energy and memories where you can collect artifact fragments."
+  ],
+  "sea_of_shadow": [
+    "Нижние глубины мира теней. Здесь можно искать фрагменты артефактов.",
+    "Depths of the shadow world where artifact fragments can be gathered."
+  ],
+  "stormwall": [
+    "Преграда между мирами живых и мёртвых. Здесь продолжается поиск фрагментов артефактов.",
+    "A barrier between living and dead. Artifact fragments can be collected here."
+  ],
+  "mirrorlands": [
+    "Одно из отражений мира живых в землях мёртвых.",
+    "A reflection of the living world in the lands of the dead."
+  ],
+  "island_below_the_sea": [
+    "Остров посреди Бездны.",
+    "An island in the midst of the Abyss."
+  ],
+  "dis": [
+    "Место встречи перевозчиков мёртвых.",
+    "A gathering place for Ferrymen."
+  ],
+  "swar": [
+    "Город наслаждений, обитель мёртвых Индии.",
+    "India’s city of the dead, also called the City of Delights."
+  ],
+  "night_markets": [
+    "Рынки в землях Свара.",
+    "Markets in the lands of Swar."
+  ],
+  "mantaqat_khayal": [
+    "Земли теней Ближнего Востока.",
+    "The Shadowlands of the Middle East."
+  ],
+  "river_of_death": [
+    "Один из крупнейших узлов Загробного мира. Здесь можно встретить Летучего голландца.",
+    "A major crossroads of the Underworld where you may encounter the Flying Dutchman."
+  ],
+  "sunless_sea": [
+    "Море под вечно тёмным небом.",
+    "A sea beneath a perpetually dark sky."
+  ],
+  "weeping_bay": [
+    "Залив у Моря душ.",
+    "A bay near the Sea of Souls."
+  ],
+  "sea_of_souls": [
+    "Море под защитой стен Стигии.",
+    "A sea sheltered by Stygia’s walls."
+  ],
+  "isle_of_sorrows": [
+    "Скалистый остров в речной дельте.",
+    "A rocky island in a river delta."
+  ],
+  "dark_kingdom_of_iron": [
+    "В Стигии можно обратиться к Харону и открыть Ониксовую башню.",
+    "In Stygia you can commune with Charon and unlock the Onyx Tower."
+  ],
+  "isle_of_eurydice": [
+    "Местонахождение Трона судьбы.",
+    "Home of the Seat of Fate."
+  ],
+  "dark_kingdom_of_clay": [
+    "Земли мёртвых, известные также как Карта.",
+    "A kingdom of the dead also known as Karta."
+  ],
+  "dark_kingdom_of_ivory": [
+    "Королевство, известное как Чаща призраков.",
+    "A kingdom known as the Bush of Ghosts."
+  ],
+  "dark_kingdom_of_obsidian": [
+    "Владение мёртвых, известное как Освежёванные земли.",
+    "A domain of the dead known as the Flayed Lands."
+  ],
+  "dark_kingdom_of_jade": [
+    "Жёлтые источники. Здесь можно обратиться к Юй Хуану.",
+    "The Yellow Springs, where you may commune with Yu Huang."
+  ],
+  "feng_tu": [
+    "Область Жёлтых источников.",
+    "A domain within the Yellow Springs."
+  ],
+  "dark_kingdom_of_sand": [
+    "Аменти, царство мёртвых Египта.",
+    "Amenti, Egypt’s kingdom of the dead."
+  ],
+  "fields_of_aaru": [
+    "Обитель судей Маат.",
+    "Home of the Judges of Ma’at."
+  ],
+  "pod_realm_labyrinth": [
+    "Открытие «Становление палачом Рока» доступно призракам, которые не стали спектрами.",
+    "The Doomslayer discovery requires a wraith who is not a Spectre."
+  ],
+  "well_of_the_void": [
+    "Место, где пустота принимает зримую форму.",
+    "A place where the Void takes physical form."
+  ],
+  "oblivion": [
+    "Воплощение энтропии. Новых соседей здесь нет.",
+    "Entropy made manifest. No further neighbors can be discovered here."
+  ],
+  "abyss": [
+    "Темница демонов, также известная как Ад.",
+    "A prison for demons, also called Hell."
+  ],
+  "aetherial_realm": [
+    "Здесь открываются пути ко дворам планетарных инкарн.",
+    "Explore here to reveal the courts of planetary Incarnae."
+  ],
+  "first_horizon": [
+    "Граница земной атмосферы.",
+    "The edge of Earth’s atmosphere."
+  ],
+  "moon": [
+    "В Умбре Луна имеет несколько обличий.",
+    "The Moon has several Umbral forms."
+  ],
+  "darkside_moon_base": [
+    "Лунный комплекс Инженеров Бездны.",
+    "A Void Engineer lunar facility."
+  ],
+  "victoria_station": [
+    "Лунная станция эфиритов.",
+    "An Etherite lunar station."
+  ],
+  "true_horizon": [
+    "Область между горизонтами с множеством миров магов.",
+    "A region between horizons containing many mage realms."
+  ],
+  "autochthonia": [
+    "Герметики называют это место миром Связывания.",
+    "Known to Hermetics as the Realm of Binding."
+  ],
+  "balador": [
+    "Обитель Культа Экстаза.",
+    "A chantry of the Cult of Ecstasy."
+  ],
+  "gernsback_continuum": [
+    "Мир Горизонта, созданный эфиритами.",
+    "A Horizon Realm built by Etherites."
+  ],
+  "midrealm": [
+    "Центральная область Умбры, откуда открываются Тропы Древних.",
+    "A central realm from which you can reveal the Paths of the Wyck."
+  ],
+  "moreauvia": [
+    "Исследовательский комплекс Моровия.",
+    "The Moreauvia research complex."
+  ],
+  "yenosia": [
+    "Прежнее название этой области — Земля снов.",
+    "A Horizon Realm once called the Land of Dreams."
+  ],
+  "null_b": [
+    "Комплекс Технократического союза.",
+    "A Technocratic Union construct."
+  ],
+  "horizon": [
+    "Цитадель Совета девяти мистических традиций.",
+    "A stronghold of the Council of Nine Mystic Traditions."
+  ],
+  "concordia": [
+    "Главный город Горизонта.",
+    "The principal city of Horizon."
+  ],
+  "sun": [
+    "Обитель Гелиоса в Глубокой Умбре.",
+    "The domain of Helios in the Deep Umbra."
+  ],
+  "mercury": [
+    "Испещрённый кратерами мир рядом с Солнцем.",
+    "A cratered world close to the Sun."
+  ],
+  "mus": [
+    "Крошечный спутник Меркурия.",
+    "A tiny moon of Mercury."
+  ],
+  "fors_collegis_mercuris": [
+    "Коллегия магов Меркурия.",
+    "A college of mages on Mercury."
+  ],
+  "seasonal_realms": [
+    "Четыре сезонных мира Вербены.",
+    "Four seasonal realms of the Verbena."
+  ],
+  "mars": [
+    "В прошлом обитаемый мир с собственной Пенумброй.",
+    "A formerly inhabited world with a Penumbra of its own."
+  ],
+  "far_horizon": [
+    "Рубеж в районе пояса астероидов.",
+    "A boundary near the asteroid belt."
+  ],
+  "cerberus": [
+    "Один из спутников Плутона.",
+    "One of Pluto’s moons."
+  ],
+  "weaver_reaches": [
+    "Застывшие нити реальности в области Ткачихи.",
+    "Strands of calcified reality in the Weaver’s domain."
+  ],
+  "wyld_reaches": [
+    "Хаотичное пространство танцующих планет и комет.",
+    "A chaotic expanse of dancing planets and comets."
+  ],
+  "wyrm_reaches": [
+    "Пространство погасших звёзд.",
+    "An expanse of burnt-out stars."
+  ],
+  "deep_umbra": [
+    "Дальнее пространство за пределами Земли. Здесь можно обнаружить необычного питомца — амёбу.",
+    "The vastness beyond Earth. An unusual pet amoeba can be found here."
+  ],
+  "central_duchy": [
+    "Сердце владений Малфеаса, отмеченное каменной спиралью.",
+    "A stone spiral marks the heart of this domain in Malfeas."
+  ],
+  "maeljin_duchies": [
+    "Владения маэлджинов за стеной из камня и костей.",
+    "The Maeljin’s domain behind walls of stone and bone."
+  ],
+  "border_duchies": [
+    "Пограничные владения Малфеаса.",
+    "The borderlands of Malfeas."
+  ],
+  "earth_pit": [
+    "Искажённое отражение земной природы.",
+    "A distorted reflection of Earth’s wilderness."
+  ],
+  "elemental_duchies": [
+    "Четыре герцогства на краю Малфеаса.",
+    "Four duchies on the rim of Malfeas."
+  ],
+  "black_spiral_labyrinth": [
+    "Лабиринт Малфеаса, известный на Востоке как Эбеновый лабиринт.",
+    "The maze of Malfeas, known in the East as the Ebon Maze."
+  ],
+  "heaven": [
+    "Для экспедиции «Лестница в небеса» нужна Истинная вера или блаженство. Событие снимает 100 стресса и исцеляет болезни. Истинная вера также даёт 2 очка навыков веры.",
+    "The Stairway to Heaven expedition requires True Faith or Beatific. Its event relieves 100 stress and cures diseases. True Faith also grants 2 faith lifestyle perk points."
+  ],
+  "dreamtime": [
+    "Редкая область у самой поверхности Умбры.",
+    "A rare shallow realm just beneath the surface of the Umbra."
+  ],
+  "chimare": [
+    "Отражение сновидения в Умбре.",
+    "The Umbral reflection of a dream."
+  ],
+  "demesne": [
+    "Личное пространство мага в Грёзах.",
+    "A mage’s private domain in the Dreaming."
+  ],
+  "near_dreaming": [
+    "Часть Грёз, ближайшая к миру бодрствующих.",
+    "The part of the Dreaming closest to the waking world."
+  ],
+  "far_dreaming": [
+    "Срединная область между Ближними и Глубокими Грёзами.",
+    "The region between the Near and Deep Dreaming."
+  ],
+  "deep_dreaming": [
+    "Самая далёкая от Земли часть Грёз. Набор открытий меняется с эпохой фей.",
+    "The furthest reaches of the Dreaming. Discoveries change with the fae era."
+  ],
+  "arcadia": [
+    "Прародина фей.",
+    "The ancestral home of the fae."
+  ],
+  "kureksarra": [
+    "Земли, известные как Красные равнины.",
+    "A land known as the Red Plains."
+  ],
+  "capecia": [
+    "Город часов в Грёзах.",
+    "The City of Clocks in the Dreaming."
+  ],
+  "arike": [
+    "Империя сожалений.",
+    "The Empire of Regret."
+  ],
+  "balloon": [
+    "Родной мир пука.",
+    "The home realm of the Pooka."
+  ],
+  "vale_of_mists": [
+    "Мистическая преграда на границе Ближних Грёз.",
+    "A mystical barrier at the edge of the Near Dreaming."
+  ],
+  "fields_behind": [
+    "Переходная область между Ближними и Дальними Грёзами.",
+    "A transitional realm between the Near and Far Dreaming."
+  ],
+  "bullydale_wastes": [
+    "Один из миров кошмаров.",
+    "A realm of nightmares."
+  ],
+  "low_dukedoms": [
+    "Владения Квокса и Мукса.",
+    "The duchies of Quox and Mux."
+  ],
+  "blotkeldur": [
+    "Один из миров кошмаров.",
+    "A realm of nightmares."
+  ],
+  "wastelands": [
+    "Один из миров кошмаров.",
+    "A realm of nightmares."
+  ],
+  "brobdingnag": [
+    "Страна великанов. Экспедиция может открыть их для найма.",
+    "A land of giants. An expedition may unlock their recruitment."
+  ],
+  "great_dream_forest": [
+    "Обширный лес, также известный как лес Дан.",
+    "A vast woodland also known as the Forest of Dán."
+  ],
+  "discordant_woods": [
+    "Часть Великого леса снов.",
+    "A region of the Great Dream Forest."
+  ],
+  "great_chasm": [
+    "После открытия Калибурна назначьте исследователя и попытайтесь вытащить меч. Справедливость, храбрость, щедрость, честность, смирение и сострадание повышают шанс получить меч и ножны.",
+    "After discovering Caliburn, station an explorer and attempt to draw the sword. Justice, bravery, generosity, honesty, humility and compassion improve the odds of receiving both sword and sheath."
+  ],
+  "middlemarch": [
+    "Предгорья Ближних Грёз.",
+    "Foothills in the Near Dreaming."
+  ],
+  "chakravada": [
+    "Величайшая гора Грёз.",
+    "The greatest mountain in the Dreaming."
+  ],
+  "goblin_market": [
+    "Рынок фей в Глубоких Грёзах.",
+    "A faerie market in the Deep Dreaming."
+  ],
+  "fin_bheara": [
+    "Поселение фей, названное в честь боггана.",
+    "A faerie settlement named for a Boggan."
+  ],
+  "mistweir": [
+    "Последняя преграда между Дальними и Глубокими Грёзами.",
+    "The final barrier between the Far and Deep Dreaming."
+  ],
+  "dream_burrow": [
+    "Карманный мир в Ближних Грёзах.",
+    "A pocket realm in the Near Dreaming."
+  ],
+  "meridianus": [
+    "Пустота, полная свирепых ветров и теневых химер.",
+    "A void filled with violent winds and shadow chimera."
+  ],
+  "sea_of_silver": [
+    "Великий океан Глубоких Грёз.",
+    "The great ocean of the Deep Dreaming."
+  ],
+  "snail_graveyards": [
+    "В Грёзах известно шесть таких мест.",
+    "Six such sites are known in the Dreaming."
+  ],
+  "spawning_fields": [
+    "Место, куда вливаются сны смертных.",
+    "A place where mortal dreams pour into the Dreaming."
+  ],
+  "forest_of_lies": [
+    "Часть Великого леса снов.",
+    "Part of the Great Dream Forest."
+  ],
+  "digital_web": [
+    "Виртуальное пространство. Открытие сети и доступ к ней проверяются отдельно.",
+    "A zone of virtual reality. Discovering the Web and entering it have separate requirements."
+  ],
+  "hollow_worlds": [
+    "Воплощения разных представлений о полой Земле.",
+    "Multiple versions of a hollow Earth."
+  ],
+  "kakuri": [
+    "Ночное царство Йоми.",
+    "The Night Realm of Yomi."
+  ],
+  "wicked_city": [
+    "Кошмарный город киберпанка и искажённого фэншуй.",
+    "A cyberpunk nightmare shaped by twisted feng shui."
+  ],
+  "hell_of_burrowing_maggots": [
+    "Владение Рангды, повелительницы мора.",
+    "The domain of Rangda, mistress of pestilence."
+  ],
+  "hell_of_being_skinned_alive": [
+    "Владение Тоу Му.",
+    "The domain of Tou Mu."
+  ],
+  "hell_of_bitter_truth": [
+    "Ад религиозных фанатиков.",
+    "A hell for religious zealots."
+  ],
+  "hell_of_spiked_chains": [
+    "Огромная равнина в землях Йоми.",
+    "A vast plain in Yomi."
+  ],
+  "qlippoth": [
+    "Отвергнутые миры незавершённой вселенной.",
+    "Discarded worlds of an unfinished universe."
+  ],
+  "doissetep": [
+    "Огромный замок в тридцать этажей.",
+    "A vast thirty-story castle."
+  ],
+  "galunlati": [
+    "Обитель Великого Уктена, тотема племени Уктена.",
+    "Home of Great Uktena, the Uktena tribal totem."
+  ],
+  "islands_of_flint": [
+    "Островные владения призраков.",
+    "An island domain of wraiths."
+  ],
+  "far_shore": [
+    "Таинственные земли под властью Сияющих.",
+    "Mysterious lands ruled by the Shining Ones."
+  ],
+  "neter_khertet": [
+    "Древняя обитель египетских мёртвых до основания Аменти.",
+    "Home of the Egyptian dead before the founding of Amenti."
+  ],
+  "dark_kingdom_of_wire": [
+    "Обитель диббуков, призраков жертв Холокоста.",
+    "Home of the dybbuk, wraiths of Holocaust victims."
+  ],
+  "shard_realm_of_prime": [
+    "Отколовшийся мир, связанный с Землёй и Луной.",
+    "A Shard Realm tied to Earth and the Moon."
+  ],
+  "red_donjon": [
+    "Обитель старинного союза магов.",
+    "The home of an ancient cabal of mages."
+  ],
+  "shard_realm_of_infinity": [
+    "Мир, связанный с Солнцем.",
+    "A Shard Realm linked to the Sun."
+  ],
+  "venus": [
+    "Раскалённый мир под тяжёлой атмосферой.",
+    "A hot world beneath a crushing atmosphere."
+  ],
+  "jupiter": [
+    "Газовый гигант со множеством лун.",
+    "A gas giant orbited by many moons."
+  ],
+  "saturn": [
+    "Газовый гигант во внешней части Солнечной системы.",
+    "A gas giant in the outer Solar System."
+  ],
+  "uranus": [
+    "Спутники этой планеты труднодоступны даже через порталы.",
+    "Portals offer limited access to this planet’s moons."
+  ],
+  "neptune": [
+    "На таком удалении от Горизонта редко встречаются маги.",
+    "Few mages venture this far beyond the Horizon."
+  ],
+  "pluto": [
+    "Ледяной мир со спутником Хароном.",
+    "An icy world orbited by Charon."
+  ],
+  "copernicus_research_center": [
+    "Огромная полупрозрачная сфера Дайсона.",
+    "An immense translucent Dyson sphere."
+  ],
+  "kingdom_of_dan": [
+    "Королевство с переменчивыми границами.",
+    "A kingdom with shifting borders."
+  ],
+  "rubezhal": [
+    "Подземная область пещер и туннелей.",
+    "An underground realm of tunnels and caverns."
+  ],
+  "irrgarten": [
+    "Мир странников на пересечении троп.",
+    "A realm of wandering where many trods meet."
+  ],
+  "myrmitown": [
+    "Родной мир богганов.",
+    "Home realm of the Boggans."
+  ],
+  "the_tunnels": [
+    "Подземный лабиринт слуагов.",
+    "The Sluagh’s underground maze."
+  ],
+  "hieronymus_continuum": [
+    "По преданию, отсюда происходят нокеры.",
+    "Said to be the birthplace of the Nockers."
+  ],
+  "wyldweir": [
+    "Горный лес, некогда находившийся под защитой Аркадии.",
+    "A forested mountain region formerly under Arcadian protection."
+  ],
+  "arawns_forge": [
+    "Кузня у одинокой чёрной горы.",
+    "A forge by a solitary black mountain."
+  ],
+  "great_engine": [
+    "Ориентир за ледяными полями Бесконечной ночи.",
+    "A landmark beyond the ice fields of Endless Night."
+  ],
+  "lake_of_sorrows": [
+    "Отражение Большого Солёного озера в Грёзах.",
+    "The Great Salt Lake’s reflection in the Dreaming."
+  ],
+  "sea_of_sorrow": [
+    "Ориентир вдали от Великого леса снов.",
+    "A landmark far from the Great Dream Forest."
+  ],
+  "rivers_of_phantasia": [
+    "Реки Грёз, пересекающие Северную Америку.",
+    "Dream rivers spanning North America."
+  ],
+  "seas_of_dream": [
+    "Отражения земных океанов в Грёзах.",
+    "Reflections of Earth’s oceans in the Dreaming."
+  ],
+  "slumbering_oceans": [
+    "Один из устойчивых ориентиров в океанах Грёз.",
+    "A stable landmark in the oceans of the Dreaming."
+  ],
+  "splintered_mountains": [
+    "Горная цепь служит ориентиром среди меняющихся Грёз.",
+    "A mountain range that endures as the Dreaming shifts."
+  ],
+  "distant_cities": [
+    "Миражи городов в Ближних Грёзах.",
+    "Visions of cities in the Near Dreaming."
+  ],
+  "madness_realm": [
+    "Здесь обретает форму безумие смертных сновидцев.",
+    "The madness of mortal dreamers takes shape here."
+  ],
+  "winterweir": [
+    "Зимняя область Дальних Грёз.",
+    "A winter realm in the Far Dreaming."
+  ],
+  "maharaurava": [
+    "Родной мир нарака.",
+    "Home realm of the Naraka."
+  ],
+  "hell_of_boiling_oil": [
+    "Один из адов Йоми с котлами кипящего жира.",
+    "A Yomi hell of boiling fat."
+  ],
+  "shard_realm_of_correspondence": [
+    "Связанная планета — Меркурий.",
+    "This realm is associated with Mercury."
+  ],
+  "shade_realm_of_correspondence": [
+    "Связанная планета — Меркурий.",
+    "This realm is associated with Mercury."
+  ],
+  "shard_realm_of_life": [
+    "Связанная планета — Венера.",
+    "This realm is associated with Venus."
+  ],
+  "shade_realm_of_life": [
+    "Связанная планета — Венера.",
+    "This realm is associated with Venus."
+  ],
+  "shard_realm_of_forces": [
+    "Связанная планета — Марс.",
+    "This realm is associated with Mars."
+  ],
+  "shade_realm_of_forces": [
+    "Связанная планета — Марс.",
+    "This realm is associated with Mars."
+  ],
+  "shard_realm_of_matter": [
+    "Связанная планета — Юпитер.",
+    "This realm is associated with Jupiter."
+  ],
+  "shade_realm_of_matter": [
+    "Связанная планета — Юпитер.",
+    "This realm is associated with Jupiter."
+  ],
+  "shard_realm_of_time": [
+    "Связанная планета — Сатурн.",
+    "This realm is associated with Saturn."
+  ],
+  "shade_realm_of_time": [
+    "Связанная планета — Сатурн.",
+    "This realm is associated with Saturn."
+  ],
+  "shard_realm_of_spirit": [
+    "Связанная планета — Уран.",
+    "This realm is associated with Uranus."
+  ],
+  "shade_realm_of_spirit": [
+    "Связанная планета — Уран.",
+    "This realm is associated with Uranus."
+  ],
+  "shard_realm_of_mind": [
+    "Связанная планета — Нептун.",
+    "This realm is associated with Neptune."
+  ],
+  "shade_realm_of_mind": [
+    "Связанная планета — Нептун.",
+    "This realm is associated with Neptune."
+  ],
+  "shard_realm_of_entropy": [
+    "Связанная планета — Плутон.",
+    "This realm is associated with Pluto."
+  ],
+  "shade_realm_of_entropy": [
+    "Связанная планета — Плутон.",
+    "This realm is associated with Pluto."
+  ],
+  "court_of_eshtarra": [
+    "Уникальная награда — «Вечная благодать могущества Эштарры». Нужны «Исцеление Земли», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Eternal Grace of Eshtarra's Might. Requires Earth Heal, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_sokhta": [
+    "Уникальная награда — «Сияющий клэйв Сохты». Нужны «Лунная мечта», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Shining Klaive of Sohkta. Requires Moondream, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_katanka_sonnak": [
+    "Уникальная награда — «Сияющий клинок Катанки-Соннак». Нужны «Очищающее пламя», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Radiant Blade of Katanka-Sonnak. Requires Cleansing Flame, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_mitanu": [
+    "Уникальная награда — «Меркуриальная маска Митану». Нужны «Касание безумия», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Mercurial Mask of Mitanu. Requires Madthought, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_hakahe": [
+    "Уникальная награда — «Пылающая маска Хакахе». Нужны «Эбеновые узы», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Burning Mask of Hakahe. Requires Ebon Binding, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_tambiyah": [
+    "Уникальная награда — «Лучезарное платье Тамбии». Нужны «Несущие будущее», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Radiant Dress of Tambiyah. Requires Bring Forth the Future, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_nerigal": [
+    "Уникальная награда — «Пылающие рога Неригала». Нужны «Сердце ледяного воина», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Burning Horns of Nerigal. Requires Heart of the Ice Warrior, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_rorg": [
+    "Уникальная награда — «Губительные когти Рорга». Нужны «Разум стаи», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Ruinous Talons of Rorg. Requires Pack Mind, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_zarok": [
+    "Уникальная награда — «Властная корона Зарока». Нужны «Величественный жест», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Imperious Crown of Zarok. Requires Grand Gesture, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_lu_bat": [
+    "Уникальная награда — «Вечные крылья Лу-Бата». Нужны «Бремя знаний», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Eternal Wings of Lu-Bat. Requires Burden of Knowledge, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_ruatma": [
+    "Уникальная награда — «Сумеречный посох Руатмы». Нужны «Дипломатический иммунитет», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Shadowed Stave of Ruatma. Requires Diplomatic Immunity, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_shantar": [
+    "Уникальная награда — «Танцующий ткацкий станок Шантар». Нужны «Затопление», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Dancing Loom of Shantar. Requires Drown, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "court_of_meros": [
+    "Уникальная награда — «Шепчущий анкх Мероса». Нужны «Трансформация сущности», исследователь и 5 000 милости (4 500 с особой наградой каэрна Каира).",
+    "Unique reward: Whispering Ankh of Meros. Requires Essential Transformation, a stationed explorer and 5,000 Grace (4,500 with the alternate Cairo caern reward)."
+  ],
+  "yomi_wan": [
+    "При старте из Умбры автоматический возврат из Йоми в исходный мир пропускается.",
+    "When starting in the Umbra, expeditions to Yomi skip the automatic return to the original realm."
+  ]
+}
